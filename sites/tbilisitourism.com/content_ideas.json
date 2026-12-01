@@ -1,3 +1,114 @@
 {
- "ideas": []
+ "ideas": [
+  {
+   "id": "tb-001",
+   "date": "2026-12-01",
+   "title": "Tbilisi to Yerevan: train, minivan or private car",
+   "path": "/getting-there/tbilisi-to-yerevan",
+   "section": "/getting-there",
+   "search_phrase": "tbilisi to yerevan",
+   "why": "The getting-there hub promises overland pages to Armenia; top travel search for the region, and competitors show conflicting train times.",
+   "priority": 1,
+   "status": "drafted"
+  },
+  {
+   "id": "tb-002",
+   "date": "2026-12-01",
+   "title": "Georgia visa and entry requirements (2026)",
+   "path": "/plan/visa-and-entry-requirements",
+   "section": "/plan",
+   "search_phrase": "georgia visa requirements",
+   "why": "New mandatory travel insurance since 1 Jan 2026 is under-covered; embassy pages dominate the query.",
+   "priority": 1,
+   "status": "drafted"
+  },
+  {
+   "id": "tb-003",
+   "date": "2026-12-01",
+   "title": "Tbilisi metro, buses and cable cars",
+   "path": "/getting-there/metro-buses-and-cable-cars",
+   "section": "/getting-there",
+   "search_phrase": "tbilisi metro",
+   "why": "Site mentions the metro on several pages but has no transit guide; 'Tbilisi metro' and 'Tbilisi public transport' are high-volume.",
+   "priority": 1,
+   "status": "drafted"
+  },
+  {
+   "id": "tb-004",
+   "date": "2026-12-01",
+   "title": "Tbilisi to Baku: overnight train and flights",
+   "path": "/getting-there/tbilisi-to-baku",
+   "section": "/getting-there",
+   "search_phrase": "tbilisi to baku",
+   "why": "Promised on the getting-there hub alongside Yerevan; check land-border status for Azerbaijan first.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "tb-005",
+   "date": "2026-12-01",
+   "title": "Davit Gareja monastery day trip",
+   "path": "/day-trips/davit-gareja",
+   "section": "/day-trips",
+   "search_phrase": "david gareja tour from tbilisi",
+   "why": "Popular day trip mentioned only as a caveat on the Kakheti page; needs booking entry in links.json.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "tb-006",
+   "date": "2026-12-01",
+   "title": "Georgian National Museum and the gold room",
+   "path": "/things-to-see/georgian-national-museum",
+   "section": "/things-to-see",
+   "search_phrase": "georgian national museum tbilisi",
+   "why": "Two-day itinerary sends readers there with no page; tickets and hours are verifiable on the official site.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "tb-007",
+   "date": "2026-12-01",
+   "title": "Fabrika and the Chughureti neighbourhood",
+   "path": "/things-to-see/fabrika",
+   "section": "/things-to-see",
+   "search_phrase": "fabrika tbilisi",
+   "why": "Itineraries route readers through Fabrika with no dedicated page.",
+   "priority": 3,
+   "status": "proposed"
+  },
+  {
+   "id": "tb-008",
+   "date": "2026-12-01",
+   "title": "Tbilisi Botanical Garden",
+   "path": "/things-to-see/botanical-garden",
+   "section": "/things-to-see",
+   "search_phrase": "tbilisi botanical garden",
+   "why": "Steady search demand; ticket price and hours verifiable at the garden's official site.",
+   "priority": 3,
+   "status": "proposed"
+  },
+  {
+   "id": "tb-009",
+   "date": "2026-12-01",
+   "title": "Tbilisi in winter: what's open and Gudauri ski day trips",
+   "path": "/plan/tbilisi-in-winter",
+   "section": "/plan",
+   "search_phrase": "tbilisi in winter",
+   "why": "Seasonal demand peaks Dec–Feb; best-time page doesn't cover winter specifics or Gudauri.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "tb-010",
+   "date": "2026-12-01",
+   "title": "Tbilisi SIM cards and eSIMs",
+   "path": "/plan/sim-cards-and-esim",
+   "section": "/plan",
+   "search_phrase": "tbilisi sim card",
+   "why": "Bolt, maps and bus apps all need data; common pre-trip query.",
+   "priority": 3,
+   "status": "proposed"
+  }
+ ]
 }
