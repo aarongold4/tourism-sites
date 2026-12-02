@@ -42,7 +42,7 @@
    "search_phrase": "navoi theatre tashkent tickets",
    "why": "Landmark with a site photo already in the bundle but no page; travellers search for tickets and dress code.",
    "priority": 2,
-   "status": "proposed"
+   "status": "drafted"
   },
   {
    "id": "tk-005",
@@ -53,7 +53,7 @@
    "search_phrase": "tashkent itinerary 2 days",
    "why": "Very common planning query; the home page sketches a day but there is no dedicated itinerary page.",
    "priority": 2,
-   "status": "proposed"
+   "status": "drafted"
   },
   {
    "id": "tk-006",
@@ -64,7 +64,7 @@
    "search_phrase": "tashkent tv tower tickets",
    "why": "Popular viewpoint with a site photo but no page; search interest in tickets and hours.",
    "priority": 2,
-   "status": "proposed"
+   "status": "drafted"
   },
   {
    "id": "tk-007",
@@ -96,6 +96,39 @@
    "section": "/things-to-do",
    "search_phrase": "minor mosque tashkent",
    "why": "Photogenic white mosque on the Ankhor canal with a site photo but no page.",
+   "priority": 3,
+   "status": "proposed"
+  },
+  {
+   "id": "tk-010",
+   "date": "2026-12-02",
+   "title": "Is Tashkent Safe? A Practical Guide for Visitors",
+   "path": "/plan-your-trip/is-tashkent-safe",
+   "section": "/plan-your-trip",
+   "search_phrase": "is tashkent safe for tourists",
+   "why": "High-volume pre-trip question; no safety page on the site; ranking pages are generic forum threads and government advisories.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "tk-011",
+   "date": "2026-12-02",
+   "title": "Tashkent to Almaty and Bishkek: Trains, Buses and Border Crossings",
+   "path": "/plan-your-trip/tashkent-to-almaty-bishkek",
+   "section": "/plan-your-trip",
+   "search_phrase": "tashkent to almaty train",
+   "why": "Common Central Asia overland route with no coverage on the site; results are outdated forum posts.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "tk-012",
+   "date": "2026-12-02",
+   "title": "Shopping in Tashkent: Suzani, Ceramics and Where to Buy Them",
+   "path": "/things-to-do/shopping-and-souvenirs",
+   "section": "/things-to-do",
+   "search_phrase": "tashkent souvenirs where to buy",
+   "why": "Clear search gap. Visitors ask where to buy suzani and ceramics; the site covers Chorsu but not crafts shopping.",
    "priority": 3,
    "status": "proposed"
   }
