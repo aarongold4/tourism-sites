@@ -299,6 +299,18 @@
     "url": "https://www.getyourguide.com/s/?q=Giza+Pyramids+private+Egyptologist+tour",
     "provider": "GetYourGuide"
    }
+  ],
+  "/egypt/grand-egyptian-museum": [
+   {
+    "label": "Book Grand Egyptian Museum tickets (official)",
+    "url": "https://tickets.gem.eg/",
+    "provider": "tickets.gem.eg (official)"
+   },
+   {
+    "label": "Compare Grand Egyptian Museum tours",
+    "url": "https://www.getyourguide.com/s/?q=Grand+Egyptian+Museum",
+    "provider": "GetYourGuide"
+   }
   ]
  }
 }
