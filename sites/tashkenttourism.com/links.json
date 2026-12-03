@@ -134,6 +134,13 @@
     "url": "https://www.getyourguide.com/s/?q=Tashkent+TV+Tower",
     "provider": "GetYourGuide"
    }
+  ],
+  "/things-to-do/navoi-theatre": [
+   {
+    "label": "Book a Tashkent city tour",
+    "url": "https://www.getyourguide.com/s/?q=Tashkent+city+tour",
+    "provider": "GetYourGuide"
+   }
   ]
  }
 }

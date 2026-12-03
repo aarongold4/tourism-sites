@@ -44,7 +44,8 @@
    "search_phrase": "navoi theatre tashkent tickets",
    "why": "Landmark with a site photo already in the bundle but no page; travellers search for tickets and dress code.",
    "priority": 2,
-   "status": "drafted"
+   "status": "published",
+   "published_url": "https://tashkenttourism.com/things-to-do/navoi-theatre"
   },
   {
    "id": "tk-005",
