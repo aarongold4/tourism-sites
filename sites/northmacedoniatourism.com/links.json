@@ -162,6 +162,13 @@
     "url": "https://www.getyourguide.com/s/?q=Stobi+tour",
     "provider": "GetYourGuide"
    }
+  ],
+  "/destinations/lake-prespa": [
+   {
+    "label": "Find Lake Prespa and Golem Grad tours",
+    "url": "https://www.getyourguide.com/s/?q=Lake+Prespa",
+    "provider": "GetYourGuide"
+   }
   ]
  }
 }

@@ -1,3 +1,16 @@
 {
- "ideas": []
+ "ideas": [
+  {
+   "id": "nm-002",
+   "date": "2026-11-26",
+   "title": "Lake Prespa and Golem Grad Island",
+   "path": "/destinations/lake-prespa",
+   "section": "/destinations",
+   "search_phrase": "lake prespa golem grad",
+   "why": "No page covers Prespa; ranking pages are years old and miss the 300 MKD Golem Grad permit and 2026 conditions.",
+   "priority": 1,
+   "status": "published",
+   "published_url": "https://northmacedoniatourism.com/destinations/lake-prespa"
+  }
+ ]
 }
