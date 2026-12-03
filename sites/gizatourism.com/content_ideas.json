@@ -1,3 +1,103 @@
 {
- "ideas": []
+ "ideas": [
+  {
+   "id": "gem-visitor-guide",
+   "date": "2026-11-30",
+   "title": "Grand Egyptian Museum: tickets, hours and how to see it",
+   "path": "/egypt/grand-egyptian-museum",
+   "section": "/egypt",
+   "search_phrase": "grand egyptian museum tickets",
+   "why": "GEM is Giza's second big draw (5.2M visitors in year one) and prices rose 1 Nov 2026; the site only has a GEM-vs-Tahrir comparison and ranking pages are resellers with stale prices.",
+   "priority": 1,
+   "status": "drafted"
+  },
+  {
+   "id": "new-entrance-and-shuttle",
+   "date": "2026-11-30",
+   "title": "Giza's new entrance and shuttle buses",
+   "path": "/getting-there/new-entrance-and-shuttle",
+   "section": "/getting-there",
+   "search_phrase": "giza pyramids new entrance shuttle bus",
+   "why": "The Cairo–Fayoum road visitor centre replaced the Mena House gate in Apr 2025; travelers search for how arrival works now and the site's transport pages predate it.",
+   "priority": 1,
+   "status": "drafted"
+  },
+  {
+   "id": "where-to-eat",
+   "date": "2026-11-30",
+   "title": "Where to eat at the Giza pyramids",
+   "path": "/plan/where-to-eat",
+   "section": "/plan",
+   "search_phrase": "restaurants near giza pyramids",
+   "why": "Khufu's (No.1 MENA 50 Best 2026) and Breadfast By The Pyramids (Jan 2026) are new; ranking pages miss them and the ticket rules.",
+   "priority": 2,
+   "status": "drafted"
+  },
+  {
+   "id": "ramadan-at-giza",
+   "date": "2026-11-30",
+   "title": "Visiting Giza and Cairo during Ramadan",
+   "path": "/plan/ramadan",
+   "section": "/plan",
+   "search_phrase": "visiting egypt during ramadan",
+   "why": "Ramadan 2027 begins around early-to-mid February, inside peak season; official Ramadan hours differ (08:00, last entry 15:30).",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "cairo-pass",
+   "date": "2026-11-30",
+   "title": "Is there a Cairo Pass or combined ticket for Giza?",
+   "path": "/plan/cairo-pass",
+   "section": "/plan",
+   "search_phrase": "cairo pass egypt worth it",
+   "why": "Frequent search; the site mentions the pass only in passing and its availability/terms need a dated, verified answer.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "giza-with-limited-mobility",
+   "date": "2026-11-30",
+   "title": "Giza with limited mobility: shuttles, ramps and what is reachable",
+   "path": "/plan/accessibility-shuttle",
+   "section": "/plan",
+   "search_phrase": "giza pyramids wheelchair access",
+   "why": "Existing accessibility page predates the 2025 shuttle system; candidate is an update rather than a new page — check before drafting.",
+   "priority": 3,
+   "status": "proposed"
+  },
+  {
+   "id": "abu-rawash",
+   "date": "2026-11-30",
+   "title": "Abu Rawash: the northernmost pyramid",
+   "path": "/things-to-see/abu-rawash",
+   "section": "/things-to-see",
+   "search_phrase": "abu rawash pyramid",
+   "why": "The pyramid field's missing site (Djedefre's pyramid); the site covers Saqqara, Dahshur and Abusir but not Abu Rawash.",
+   "priority": 3,
+   "status": "proposed"
+  },
+  {
+   "id": "fayoum-day-trip",
+   "date": "2026-11-30",
+   "title": "Fayoum and Wadi el-Rayan day trip from Giza",
+   "path": "/egypt/fayoum-day-trip",
+   "section": "/egypt",
+   "search_phrase": "fayoum day trip from cairo",
+   "why": "The new Giza gate is on the Cairo–Fayoum road; Wadi el-Hitan (UNESCO) and Wadi el-Rayan are a popular day trip the site doesn't cover.",
+   "priority": 3,
+   "status": "proposed"
+  },
+  {
+   "id": "horse-riding-at-the-pyramids",
+   "date": "2026-11-30",
+   "title": "Horse and carriage rides at the pyramids after the 2026 rules",
+   "path": "/tours/horse-and-carriage-rides",
+   "section": "/tours",
+   "search_phrase": "horse riding giza pyramids",
+   "why": "Aug 2026 regulation programme (riding zone, Brooke partnership); the camel-ride page doesn't cover horses or carriages.",
+   "priority": 3,
+   "status": "proposed"
+  }
+ ]
 }
