@@ -35,6 +35,109 @@
    "priority": 1,
    "status": "published",
    "published_url": "https://northmacedoniatourism.com/skopje/kale-fortress"
+  },
+  {
+   "id": "nm-004",
+   "date": "2026-12-03",
+   "title": "Skopje Airport to the City Centre: Shuttle Bus, Taxi and Car Hire",
+   "path": "/plan/skopje-airport-to-city",
+   "section": "/plan",
+   "search_phrase": "skopje airport to city center",
+   "why": "The first question every visitor has; top-ranking guides still name the old shuttle operator, the closed Kapitol stop and outdated fares.",
+   "priority": 1,
+   "status": "drafted",
+   "draft_file": "pages/skopje-airport-to-city.json"
+  },
+  {
+   "id": "nm-005",
+   "date": "2026-12-03",
+   "title": "Ohrid to Tirana: Bus Times, Fares and the Border Crossing",
+   "path": "/plan/ohrid-to-tirana",
+   "section": "/plan",
+   "search_phrase": "ohrid to tirana bus",
+   "why": "Most popular cross-border link for North Macedonia–Albania trips; the site only mentions it in one line on the getting-there page.",
+   "priority": 1,
+   "status": "drafted",
+   "draft_file": "pages/ohrid-to-tirana.json"
+  },
+  {
+   "id": "nm-006",
+   "date": "2026-12-03",
+   "title": "Heraclea Lyncestis: Bitola’s Roman City and How to Visit",
+   "path": "/destinations/heraclea-lyncestis",
+   "section": "/destinations",
+   "search_phrase": "heraclea lyncestis",
+   "why": "Major archaeological site covered only briefly on the Bitola page; most ranking guides miss that the mosaics are under sand from October to April.",
+   "priority": 2,
+   "status": "drafted",
+   "draft_file": "pages/heraclea-lyncestis.json",
+   "on_publish_note": "Attraction page: on publish, add a links.json entry (e.g. GetYourGuide search https://www.getyourguide.com/s/?q=Bitola+Heraclea) in the same commit; not added now because the audit rejects links.json entries for routes that are not live."
+  },
+  {
+   "id": "nm-007",
+   "date": "2026-12-03",
+   "title": "Skiing in North Macedonia: Mavrovo and Popova Šapka",
+   "path": "/things-to-do/skiing",
+   "section": "/things-to-do",
+   "search_phrase": "skiing north macedonia",
+   "why": "Seasonal search peak December–March; the site has a Mavrovo ski hotels page but no guide to the resorts, lifts and passes.",
+   "priority": 1,
+   "status": "proposed"
+  },
+  {
+   "id": "nm-008",
+   "date": "2026-12-03",
+   "title": "Skopje to Sofia by Bus",
+   "path": "/plan/skopje-to-sofia",
+   "section": "/plan",
+   "search_phrase": "skopje to sofia bus",
+   "why": "High-volume cross-border transport search with no dedicated page; aggregators disagree on times.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "nm-009",
+   "date": "2026-12-03",
+   "title": "Skopje to Thessaloniki: Bus, Train and Driving",
+   "path": "/plan/skopje-to-thessaloniki",
+   "section": "/plan",
+   "search_phrase": "skopje to thessaloniki",
+   "why": "Common route for travelers flying into Thessaloniki; not covered beyond a one-line mention.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "nm-010",
+   "date": "2026-12-03",
+   "title": "Driving in North Macedonia: Tolls, Rules and Car Hire",
+   "path": "/plan/driving",
+   "section": "/plan",
+   "search_phrase": "driving in north macedonia",
+   "why": "Getting-around page covers rental briefly; the state roads authority publishes current toll rates the site could cite.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "nm-011",
+   "date": "2026-12-03",
+   "title": "Kokino Megalithic Observatory",
+   "path": "/destinations/kokino",
+   "section": "/destinations",
+   "search_phrase": "kokino observatory",
+   "why": "On UNESCO’s tentative list for North Macedonia; only a paragraph on the day-trips page.",
+   "priority": 3,
+   "status": "proposed"
+  },
+  {
+   "id": "nm-012",
+   "date": "2026-12-03",
+   "title": "Kratovo: The Town in a Volcanic Crater",
+   "path": "/destinations/kratovo",
+   "section": "/destinations",
+   "search_phrase": "kratovo north macedonia",
+   "why": "Distinctive town with medieval towers and bridges; no page on the site.",
+   "priority": 3,
+   "status": "proposed"
   }
  ]
 }

@@ -1,0 +1,8 @@
+# northmacedoniatourism.com changelog
+
+Fact fixes to the compiled app (`app/assets/index-*.js`) are exact single-occurrence string replacements (CLAUDE.md rule 3).
+
+## 2026-12-03 — weekly audit
+
+- **/culture/mother-teresa** — "Opened in 2010 on Macedonia Street" → "Opened in 2009 on Macedonia Street". The Memorial House opened on 30 January 2009. Sources: https://balkaninsight.com/2009/01/30/macedonia-opens-mother-teresa-house/ (via https://en.wikipedia.org/wiki/Memorial_House_of_Mother_Teresa), https://www.euronews.com/travel/2015/12/07/skopje-remembers-mother-teresa
+- **Skopje–Ohrid bus fare and frequency (12 strings)** — "€8–14" → "€14–16" and "16–20 / up to 20 / 16–18 departures daily" → "around 10 (direct) departures daily", on /ohrid (hub stat, getting-there paragraph, FAQ), /north-macedonia-travel-guide, /plan, /plan/getting-around, /plan/costs-budget, /itineraries and /itineraries/3-days. Now consistent with the site's own /plan/skopje-to-ohrid page (Galeb 950 MKD ≈ €15, Classic ≈ €16; 10 scheduled direct departures). Sources: https://www.obilet.com/en/bus-ticket/skopje-ohrid, https://macedoniaguidebook.com/transport/how-to-get-to-ohrid-from-skopje/ (Sep 2026: 850–980 MKD, ~9–10 departures 06:30–19:30), https://travelcoolplaces.com/skopje-to-ohrid/ (Nov 2026)
