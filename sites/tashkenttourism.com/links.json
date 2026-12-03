@@ -127,6 +127,13 @@
     "url": "https://www.getyourguide.com/s/?q=Uzbekistan+Silk+Road+tour+Samarkand+Bukhara+Khiva",
     "provider": "GetYourGuide"
    }
+  ],
+  "/things-to-do/tashkent-tv-tower": [
+   {
+    "label": "Tashkent city tours",
+    "url": "https://www.getyourguide.com/s/?q=Tashkent+TV+Tower",
+    "provider": "GetYourGuide"
+   }
   ]
  }
 }

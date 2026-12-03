@@ -64,7 +64,8 @@
    "search_phrase": "tashkent tv tower tickets",
    "why": "Popular viewpoint with a site photo but no page; search interest in tickets and hours.",
    "priority": 2,
-   "status": "drafted"
+   "status": "published",
+   "published_url": "https://tashkenttourism.com/things-to-do/tashkent-tv-tower"
   },
   {
    "id": "tk-007",

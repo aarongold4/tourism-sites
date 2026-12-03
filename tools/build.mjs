@@ -157,7 +157,17 @@ for (const p of pages) {
     return '<!doctype html>\n' + document.documentElement.outerHTML;
   }, [{ ...p, site_name: site.name, privacy_path: T.privacy, addendum: privacyAddendum }, ORIGIN]);
   await tpl.close();
-  rendered[p.path] = html.replaceAll(LOCAL, '');
+  let out = html;
+  if (cfg.links && cfg.links[p.path]) {
+    // static page on a booking route: let the shared runtime (tsa-addons) add the booking block, as for SPA routes
+    const sp = await ctx.newPage();
+    await sp.route(LOCAL + p.path, r => r.fulfill({ status: 200, contentType: 'text/html', body: html }));
+    await sp.goto(LOCAL + p.path, { waitUntil: 'networkidle', timeout: 60000 });
+    await sp.waitForFunction(r => window.__tsaApplied === r && document.getElementById('tsa-book'), p.path, { timeout: 20000 });
+    out = '<!doctype html>\n' + await sp.evaluate(() => document.documentElement.outerHTML);
+    await sp.close();
+  }
+  rendered[p.path] = out.replaceAll(LOCAL, '');
 }
 await browser.close(); srv.close();
 
