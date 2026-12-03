@@ -132,7 +132,7 @@ for (const p of pages) {
     const addendum = (pg.path === pg.privacy_path && !pg.body_html.includes('tsa-ads-privacy')) ? '<section id="tsa-ads-privacy">' + pg.addendum + '</section>' : '';
     const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
     h1.textContent = pg.title;
-    if (hdr.querySelectorAll('p').length > 6) {
+    if (hdr.querySelectorAll('p').length > 6 || ![...main.children].some(c => c !== hdr)) {
       // single-container layout: keep eyebrow + h1, replace everything after the h1
       [...main.children].forEach(c => { if (c !== hdr) c.remove(); });
       while (h1.nextSibling) h1.nextSibling.remove();

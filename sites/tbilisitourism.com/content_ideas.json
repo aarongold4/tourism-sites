@@ -33,7 +33,8 @@
    "search_phrase": "tbilisi metro",
    "why": "Site mentions the metro on several pages but has no transit guide; 'Tbilisi metro' and 'Tbilisi public transport' are high-volume.",
    "priority": 1,
-   "status": "drafted"
+   "status": "published",
+   "published_url": "https://tbilisitourism.com/getting-there/metro-buses-and-cable-cars"
   },
   {
    "id": "tb-004",
