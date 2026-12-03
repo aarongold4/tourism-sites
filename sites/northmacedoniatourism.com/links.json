@@ -169,6 +169,13 @@
     "url": "https://www.getyourguide.com/s/?q=Lake+Prespa",
     "provider": "GetYourGuide"
    }
+  ],
+  "/skopje/kale-fortress": [
+   {
+    "label": "See Skopje old town walking tours",
+    "url": "https://www.getyourguide.com/s/?q=Skopje+Fortress+walking+tour",
+    "provider": "GetYourGuide"
+   }
   ]
  }
 }

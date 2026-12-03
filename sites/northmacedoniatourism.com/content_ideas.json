@@ -23,6 +23,18 @@
    "priority": 1,
    "status": "published",
    "published_url": "https://northmacedoniatourism.com/plan/skopje-to-ohrid"
+  },
+  {
+   "id": "nm-003",
+   "date": "2026-11-26",
+   "title": "Skopje Fortress (Kale): History, Museums and How to Visit",
+   "path": "/skopje/kale-fortress",
+   "section": "/skopje",
+   "search_phrase": "skopje fortress kale",
+   "why": "Skopje's most visible landmark has no page; ranking pages miss that its two museums are built but unopened (due 2027).",
+   "priority": 1,
+   "status": "published",
+   "published_url": "https://northmacedoniatourism.com/skopje/kale-fortress"
   }
  ]
 }
