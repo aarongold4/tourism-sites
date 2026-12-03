@@ -32,7 +32,8 @@
    "search_phrase": "restaurants near giza pyramids",
    "why": "Khufu's (No.1 MENA 50 Best 2026) and Breadfast By The Pyramids (Jan 2026) are new; ranking pages miss them and the ticket rules.",
    "priority": 2,
-   "status": "drafted"
+   "status": "published",
+   "published_url": "https://gizatourism.com/plan/where-to-eat"
   },
   {
    "id": "ramadan-at-giza",
