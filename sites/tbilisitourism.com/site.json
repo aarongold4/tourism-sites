@@ -31,5 +31,6 @@
   "/things-to-see",
   "/tours"
  ],
- "more_heading": "More Tbilisi guides"
+ "more_heading": "More Tbilisi guides",
+ "static_template_route": "/privacy"
 }
