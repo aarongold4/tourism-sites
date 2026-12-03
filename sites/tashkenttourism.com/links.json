@@ -141,6 +141,13 @@
     "url": "https://www.getyourguide.com/s/?q=Tashkent+city+tour",
     "provider": "GetYourGuide"
    }
+  ],
+  "/things-to-do/tashkent-museums": [
+   {
+    "label": "Tashkent city tours with museum visits",
+    "url": "https://www.getyourguide.com/s/?q=Tashkent+museum+tour",
+    "provider": "GetYourGuide"
+   }
   ]
  }
 }

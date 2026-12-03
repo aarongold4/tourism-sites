@@ -33,7 +33,8 @@
    "search_phrase": "best museums in tashkent",
    "why": "The site says Tashkent has the country's best museums but has no museum page; 2026 reopenings and closures make competing guides out of date.",
    "priority": 1,
-   "status": "drafted"
+   "status": "published",
+   "published_url": "https://tashkenttourism.com/things-to-do/tashkent-museums"
   },
   {
    "id": "tk-004",
