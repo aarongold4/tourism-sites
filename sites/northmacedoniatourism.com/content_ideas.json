@@ -11,6 +11,18 @@
    "priority": 1,
    "status": "published",
    "published_url": "https://northmacedoniatourism.com/destinations/lake-prespa"
+  },
+  {
+   "id": "nm-001",
+   "date": "2026-11-26",
+   "title": "Skopje to Ohrid by Bus: Timetable, Fares and Tips",
+   "path": "/plan/skopje-to-ohrid",
+   "section": "/plan",
+   "search_phrase": "skopje to ohrid bus",
+   "why": "The most-searched transport question for the country; ranking aggregators contradict each other and this week's audit found the site's fare figure was out of date.",
+   "priority": 1,
+   "status": "published",
+   "published_url": "https://northmacedoniatourism.com/plan/skopje-to-ohrid"
   }
  ]
 }
