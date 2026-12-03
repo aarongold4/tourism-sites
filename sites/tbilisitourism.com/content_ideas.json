@@ -105,13 +105,14 @@
   {
    "id": "tb-010",
    "date": "2026-12-01",
-   "title": "Tbilisi SIM cards and eSIMs",
-   "path": "/plan/sim-cards-and-esim",
+   "title": "SIM Cards and eSIMs in Tbilisi: Magti vs Silknet vs Cellfie (2026)",
+   "path": "/plan/sim-cards-esim",
    "section": "/plan",
    "search_phrase": "tbilisi sim card",
    "why": "Bolt, maps and bus apps all need data; common pre-trip query.",
    "priority": 3,
-   "status": "proposed"
+   "status": "published",
+   "published_url": "https://tbilisitourism.com/plan/sim-cards-esim"
   }
  ]
 }
