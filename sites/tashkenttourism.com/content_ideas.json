@@ -57,7 +57,8 @@
    "search_phrase": "tashkent itinerary 2 days",
    "why": "Very common planning query; the home page sketches a day but there is no dedicated itinerary page.",
    "priority": 2,
-   "status": "drafted"
+   "status": "published",
+   "published_url": "https://tashkenttourism.com/plan-your-trip/tashkent-itinerary"
   },
   {
    "id": "tk-006",
