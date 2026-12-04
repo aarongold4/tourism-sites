@@ -57,8 +57,10 @@
    "search_phrase": "ohrid to tirana bus",
    "why": "Most popular cross-border link for North Macedonia–Albania trips; the site only mentions it in one line on the getting-there page.",
    "priority": 1,
-   "status": "drafted",
-   "draft_file": "pages/ohrid-to-tirana.json"
+   "status": "published",
+   "draft_file": "pages/ohrid-to-tirana.json",
+   "published_url": "https://northmacedoniatourism.com/plan/ohrid-to-tirana",
+   "published": "2026-12-04"
   },
   {
    "id": "nm-022",
