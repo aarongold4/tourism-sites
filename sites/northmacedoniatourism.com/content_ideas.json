@@ -69,9 +69,9 @@
    "search_phrase": "heraclea lyncestis",
    "why": "Major archaeological site covered only briefly on the Bitola page; most ranking guides miss that the mosaics are under sand from October to April.",
    "priority": 2,
-   "status": "drafted",
+   "status": "published",
    "draft_file": "pages/heraclea-lyncestis.json",
-   "on_publish_note": "Attraction page: on publish, add a links.json entry (e.g. GetYourGuide search https://www.getyourguide.com/s/?q=Bitola+Heraclea) in the same commit; not added now because the audit rejects links.json entries for routes that are not live."
+   "published_url": "https://northmacedoniatourism.com/destinations/heraclea-lyncestis"
   },
   {
    "id": "nm-023",

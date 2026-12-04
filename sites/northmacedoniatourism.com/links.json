@@ -176,6 +176,13 @@
     "url": "https://www.getyourguide.com/s/?q=Skopje+Fortress+walking+tour",
     "provider": "GetYourGuide"
    }
+  ],
+  "/destinations/heraclea-lyncestis": [
+   {
+    "label": "Find Bitola & Heraclea tours",
+    "url": "https://www.getyourguide.com/s/?q=Bitola+Heraclea",
+    "provider": "GetYourGuide"
+   }
   ]
  }
 }
