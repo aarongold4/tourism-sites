@@ -111,13 +111,16 @@
   {
    "id": "nm-026",
    "date": "2026-12-03",
-   "title": "Driving in North Macedonia: Tolls, Rules and Car Hire",
-   "path": "/plan/driving",
+   "title": "Driving in North Macedonia: Car Rental, Tolls and Road Rules",
+   "path": "/plan/driving-in-north-macedonia",
    "section": "/plan",
    "search_phrase": "driving in north macedonia",
    "why": "Getting-around page covers rental briefly; the state roads authority publishes current toll rates the site could cite.",
    "priority": 2,
-   "status": "proposed"
+   "status": "published",
+   "published_url": "https://northmacedoniatourism.com/plan/driving-in-north-macedonia",
+   "draft_file": "pages/driving-in-north-macedonia.json",
+   "note": "Published 2026-12-04 from the approved nm-006 draft (old duplicate task); facts re-verified 2026-12-04."
   },
   {
    "id": "nm-027",
