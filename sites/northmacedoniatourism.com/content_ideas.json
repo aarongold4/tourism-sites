@@ -45,8 +45,10 @@
    "search_phrase": "skopje airport to city center",
    "why": "The first question every visitor has; top-ranking guides still name the old shuttle operator, the closed Kapitol stop and outdated fares.",
    "priority": 1,
-   "status": "drafted",
-   "draft_file": "pages/skopje-airport-to-city.json"
+   "status": "published",
+   "draft_file": "pages/skopje-airport-to-city.json",
+   "published_url": "https://northmacedoniatourism.com/plan/skopje-airport-to-city",
+   "published": "2026-12-04"
   },
   {
    "id": "nm-021",
