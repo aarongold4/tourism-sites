@@ -9,7 +9,19 @@
    "search_phrase": "petra roman theatre",
    "why": "Already linked from existing Petra pages but never written; currently a temporary redirect.",
    "priority": 1,
-   "status": "proposed"
+   "status": "drafted",
+   "booking_links": [
+    {
+     "label": "Petra guided walking tour",
+     "url": "https://www.getyourguide.com/s/?q=Petra+guided+tour",
+     "provider": "GetYourGuide"
+    },
+    {
+     "label": "Buy Petra entry with Jordan Pass",
+     "url": "https://www.jordanpass.jo/",
+     "provider": "Jordan Pass (official)"
+    }
+   ]
   },
   {
    "id": "2026-11-21-2",
@@ -53,7 +65,19 @@
    "search_phrase": "al khubtha trail petra",
    "why": "Already linked from existing Petra pages but never written; currently a temporary redirect.",
    "priority": 1,
-   "status": "proposed"
+   "status": "drafted",
+   "booking_links": [
+    {
+     "label": "Buy Petra entry with Jordan Pass",
+     "url": "https://www.jordanpass.jo/",
+     "provider": "Jordan Pass (official)"
+    },
+    {
+     "label": "Guided Petra hikes",
+     "url": "https://www.getyourguide.com/s/?q=Petra+hiking+tour",
+     "provider": "GetYourGuide"
+    }
+   ]
   },
   {
    "id": "2026-11-21-6",
@@ -64,6 +88,51 @@
    "search_phrase": "jebel haroun hike",
    "why": "Already linked from existing Petra pages but never written; currently a temporary redirect.",
    "priority": 1,
+   "status": "drafted",
+   "booking_links": [
+    {
+     "label": "Buy Petra entry with Jordan Pass",
+     "url": "https://www.jordanpass.jo/",
+     "provider": "Jordan Pass (official)"
+    },
+    {
+     "label": "Guided Jebel Haroun hike",
+     "url": "https://www.getyourguide.com/s/?q=Petra+Jebel+Haroun+hike",
+     "provider": "GetYourGuide"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-06-1",
+   "date": "2026-12-06",
+   "title": "The Petra Back Door Trail: Little Petra to the Monastery",
+   "path": "/things-to-do/back-door-trail",
+   "section": "/things-to-do",
+   "search_phrase": "petra back door trail",
+   "why": "Widely searched alternative entry to the Monastery from Little Petra/Umm Sayhoun; the site has no page on it.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "2026-12-06-2",
+   "date": "2026-12-06",
+   "title": "Grand Mercure Petra (formerly Mövenpick Nabatean Castle)",
+   "path": "/hotels/grand-mercure-petra",
+   "section": "/hotels",
+   "search_phrase": "grand mercure petra",
+   "why": "The hotel the site covers as Mövenpick Nabatean Castle now trades as Grand Mercure Petra (Accor); searchers use the new name.",
+   "priority": 1,
+   "status": "proposed"
+  },
+  {
+   "id": "2026-12-06-3",
+   "date": "2026-12-06",
+   "title": "The Petra Museum at the Visitor Centre",
+   "path": "/things-to-do/petra-museum",
+   "section": "/things-to-do",
+   "search_phrase": "petra museum",
+   "why": "The museum beside the Visitor Centre is a common search with no page on the site.",
+   "priority": 2,
    "status": "proposed"
   }
  ]
