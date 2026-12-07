@@ -201,6 +201,18 @@
     "url": "https://www.getyourguide.com/s/?q=Petra+hiking+tour",
     "provider": "GetYourGuide"
    }
+  ],
+  "/things-to-do/roman-theatre": [
+   {
+    "label": "Petra guided walking tour",
+    "url": "https://www.getyourguide.com/s/?q=Petra+guided+tour",
+    "provider": "GetYourGuide"
+   },
+   {
+    "label": "Buy Petra entry with Jordan Pass",
+    "url": "https://www.jordanpass.jo/",
+    "provider": "Jordan Pass (official)"
+   }
   ]
  }
 }

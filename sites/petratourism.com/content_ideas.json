@@ -9,7 +9,7 @@
    "search_phrase": "petra roman theatre",
    "why": "Already linked from existing Petra pages but never written; currently a temporary redirect.",
    "priority": 1,
-   "status": "drafted",
+   "status": "published",
    "booking_links": [
     {
      "label": "Petra guided walking tour",
@@ -21,7 +21,8 @@
      "url": "https://www.jordanpass.jo/",
      "provider": "Jordan Pass (official)"
     }
-   ]
+   ],
+   "published_url": "https://petratourism.com/things-to-do/roman-theatre"
   },
   {
    "id": "2026-11-21-2",
