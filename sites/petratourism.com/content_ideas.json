@@ -88,7 +88,7 @@
    "search_phrase": "jebel haroun hike",
    "why": "Already linked from existing Petra pages but never written; currently a temporary redirect.",
    "priority": 1,
-   "status": "drafted",
+   "status": "published",
    "booking_links": [
     {
      "label": "Buy Petra entry with Jordan Pass",
@@ -100,7 +100,8 @@
      "url": "https://www.getyourguide.com/s/?q=Petra+Jebel+Haroun+hike",
      "provider": "GetYourGuide"
     }
-   ]
+   ],
+   "published_url": "https://petratourism.com/things-to-do/jebel-haroun"
   },
   {
    "id": "2026-12-06-1",

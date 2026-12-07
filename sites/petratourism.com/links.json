@@ -177,6 +177,18 @@
     "url": "https://www.getyourguide.com/s/?q=Little+Petra+Siq+al-Barid+tour",
     "provider": "GetYourGuide"
    }
+  ],
+  "/things-to-do/jebel-haroun": [
+   {
+    "label": "Buy Petra entry with Jordan Pass",
+    "url": "https://www.jordanpass.jo/",
+    "provider": "Jordan Pass (official)"
+   },
+   {
+    "label": "Guided Jebel Haroun hike",
+    "url": "https://www.getyourguide.com/s/?q=Petra+Jebel+Haroun+hike",
+    "provider": "GetYourGuide"
+   }
   ]
  }
 }
