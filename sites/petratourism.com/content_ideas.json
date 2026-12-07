@@ -65,7 +65,7 @@
    "search_phrase": "al khubtha trail petra",
    "why": "Already linked from existing Petra pages but never written; currently a temporary redirect.",
    "priority": 1,
-   "status": "drafted",
+   "status": "published",
    "booking_links": [
     {
      "label": "Buy Petra entry with Jordan Pass",
@@ -77,7 +77,8 @@
      "url": "https://www.getyourguide.com/s/?q=Petra+hiking+tour",
      "provider": "GetYourGuide"
     }
-   ]
+   ],
+   "published_url": "https://petratourism.com/things-to-do/al-khubtha-trail"
   },
   {
    "id": "2026-11-21-6",

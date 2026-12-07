@@ -189,6 +189,18 @@
     "url": "https://www.getyourguide.com/s/?q=Petra+Jebel+Haroun+hike",
     "provider": "GetYourGuide"
    }
+  ],
+  "/things-to-do/al-khubtha-trail": [
+   {
+    "label": "Buy Petra entry with Jordan Pass",
+    "url": "https://www.jordanpass.jo/",
+    "provider": "Jordan Pass (official)"
+   },
+   {
+    "label": "Guided Petra hikes",
+    "url": "https://www.getyourguide.com/s/?q=Petra+hiking+tour",
+    "provider": "GetYourGuide"
+   }
   ]
  }
 }
