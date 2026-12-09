@@ -134,6 +134,18 @@
     "url": "https://www.getyourguide.com/s/?q=Georgian+National+Museum+Tbilisi",
     "provider": "GetYourGuide"
    }
+  ],
+  "/day-trips/davit-gareja": [
+   {
+    "label": "See Davit Gareja day tours",
+    "url": "https://www.getyourguide.com/s/?q=David+Gareja+from+Tbilisi",
+    "provider": "GetYourGuide"
+   },
+   {
+    "label": "Davit Gareja + Sighnaghi day trip",
+    "url": "https://www.getyourguide.com/s/?q=David+Gareja+Sighnaghi+day+trip",
+    "provider": "GetYourGuide"
+   }
   ]
  }
 }

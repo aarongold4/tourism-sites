@@ -56,7 +56,7 @@
    "search_phrase": "david gareja tour from tbilisi",
    "why": "Popular day trip mentioned only as a caveat on the Kakheti page; needs booking entry in links.json.",
    "priority": 2,
-   "status": "drafted",
+   "status": "published",
    "booking_links": [
     {
      "label": "See Davit Gareja day tours",
@@ -69,7 +69,9 @@
      "provider": "GetYourGuide"
     }
    ],
-   "drafted": "2026-12-08"
+   "drafted": "2026-12-08",
+   "published_url": "https://tbilisitourism.com/day-trips/davit-gareja",
+   "published": "2026-12-09"
   },
   {
    "id": "tb-006",
