@@ -146,6 +146,13 @@
     "url": "https://www.getyourguide.com/s/?q=David+Gareja+Sighnaghi+day+trip",
     "provider": "GetYourGuide"
    }
+  ],
+  "/plan/tbilisi-in-winter": [
+   {
+    "label": "See Gudauri ski day trips",
+    "url": "https://www.getyourguide.com/s/?q=Gudauri+ski+day+trip+from+Tbilisi",
+    "provider": "GetYourGuide"
+   }
   ]
  }
 }

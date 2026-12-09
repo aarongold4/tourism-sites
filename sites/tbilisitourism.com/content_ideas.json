@@ -125,7 +125,7 @@
    "search_phrase": "tbilisi in winter",
    "why": "Seasonal demand peaks Dec–Feb; best-time page doesn't cover winter specifics or Gudauri.",
    "priority": 2,
-   "status": "drafted",
+   "status": "published",
    "booking_links": [
     {
      "label": "See Gudauri ski day trips",
@@ -133,7 +133,8 @@
      "provider": "GetYourGuide"
     }
    ],
-   "drafted": "2026-12-08"
+   "drafted": "2026-12-08",
+   "published_url": "https://tbilisitourism.com/plan/tbilisi-in-winter"
   },
   {
    "id": "tb-010",
