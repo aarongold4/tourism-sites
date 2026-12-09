@@ -18,3 +18,10 @@ Fact fixes made by the weekly audit. App-page fixes are exact single-occurrence 
 - **Tbilisi–Sighnaghi marshrutka (/day-trips/kakheti-wine-region, 2 places): "around 10 GEL, roughly two hours" → "10–15 GEL, two to two and a half hours".** Current sources report both 10 GEL and 15 GEL.
   - https://wander-lush.org/tbilisi-to-sighnaghi-telavi/ (updated 20 Jul 2026: 15 GEL, 2–2.5 h)
   - Older reports (visitsighnaghi.com, undated) give 10 GEL, so the range covers both.
+
+## 2026-12-08 — weekly audit
+
+No fact changes. Checked (ISO week 50 rotation): /hotels, /food-and-wine, /day-trips/uplistsikhe-gori, /things-to-see/dry-bridge-market, /hotels/vera-vake, /itineraries/three-days-tbilisi, /terms, /plan/best-time-to-visit, /food-and-wine/supra-guide, /getting-there/tbilisi-to-yerevan.
+- Tbilisoba in October (/plan/best-time-to-visit): confirmed, 3–4 Oct 2026 — https://sovanews.tv/en/2026/09/22/tbilisoba-city-festival-to-take-place-on-october-3-4-across-five-locations/
+- Dry Bridge market "daily, mid-morning to late afternoon": consistent with 10:00–17:00 daily — https://wander-lush.org/dry-bridge-market-tbilisi-flea-market/
+- Tbilisi–Yerevan train 371 times: verified against South Caucasus Railway on 3 Dec 2026 (page written that day); not re-checked.

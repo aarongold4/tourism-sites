@@ -43,7 +43,7 @@
    "path": "/getting-there/tbilisi-to-baku",
    "section": "/getting-there",
    "search_phrase": "tbilisi to baku",
-   "why": "Promised on the getting-there hub alongside Yerevan; check land-border status for Azerbaijan first.",
+   "why": "Promised on the getting-there hub alongside Yerevan; check land-border status for Azerbaijan first. Held 2026-12-08: confirm the Azerbaijan land border/train status from an official source before drafting.",
    "priority": 2,
    "status": "proposed"
   },
@@ -56,7 +56,20 @@
    "search_phrase": "david gareja tour from tbilisi",
    "why": "Popular day trip mentioned only as a caveat on the Kakheti page; needs booking entry in links.json.",
    "priority": 2,
-   "status": "proposed"
+   "status": "drafted",
+   "booking_links": [
+    {
+     "label": "See Davit Gareja day tours",
+     "url": "https://www.getyourguide.com/s/?q=David+Gareja+from+Tbilisi",
+     "provider": "GetYourGuide"
+    },
+    {
+     "label": "Davit Gareja + Sighnaghi day trip",
+     "url": "https://www.getyourguide.com/s/?q=David+Gareja+Sighnaghi+day+trip",
+     "provider": "GetYourGuide"
+    }
+   ],
+   "drafted": "2026-12-08"
   },
   {
    "id": "tb-006",
@@ -67,7 +80,15 @@
    "search_phrase": "georgian national museum tbilisi",
    "why": "Two-day itinerary sends readers there with no page; tickets and hours are verifiable on the official site.",
    "priority": 2,
-   "status": "proposed"
+   "status": "drafted",
+   "booking_links": [
+    {
+     "label": "See tours including the National Museum",
+     "url": "https://www.getyourguide.com/s/?q=Georgian+National+Museum+Tbilisi",
+     "provider": "GetYourGuide"
+    }
+   ],
+   "drafted": "2026-12-08"
   },
   {
    "id": "tb-007",
@@ -100,7 +121,15 @@
    "search_phrase": "tbilisi in winter",
    "why": "Seasonal demand peaks Dec–Feb; best-time page doesn't cover winter specifics or Gudauri.",
    "priority": 2,
-   "status": "proposed"
+   "status": "drafted",
+   "booking_links": [
+    {
+     "label": "See Gudauri ski day trips",
+     "url": "https://www.getyourguide.com/s/?q=Gudauri+ski+day+trip+from+Tbilisi",
+     "provider": "GetYourGuide"
+    }
+   ],
+   "drafted": "2026-12-08"
   },
   {
    "id": "tb-010",
@@ -113,6 +142,39 @@
    "priority": 3,
    "status": "published",
    "published_url": "https://tbilisitourism.com/plan/sim-cards-esim"
+  },
+  {
+   "id": "tb-011",
+   "date": "2026-12-08",
+   "title": "Borjomi and Bakuriani from Tbilisi",
+   "path": "/day-trips/borjomi",
+   "section": "/day-trips",
+   "search_phrase": "borjomi day trip from tbilisi",
+   "why": "Day-trips hub names Borjomi as a planned extension; spa park plus the Kukushka train restart give it fresh demand.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "tb-012",
+   "date": "2026-12-08",
+   "title": "Chronicle of Georgia monument",
+   "path": "/things-to-see/chronicle-of-georgia",
+   "section": "/things-to-see",
+   "search_phrase": "chronicle of georgia tbilisi",
+   "why": "One of the most-searched Tbilisi sights with no page on the site; free, easy to verify, pairs with the Tbilisi Sea.",
+   "priority": 3,
+   "status": "proposed"
+  },
+  {
+   "id": "tb-013",
+   "date": "2026-12-08",
+   "title": "Open Air Museum of Ethnography",
+   "path": "/things-to-see/ethnographic-museum",
+   "section": "/things-to-see",
+   "search_phrase": "tbilisi ethnographic museum",
+   "why": "Linked from the National Museum draft as a branch worth adding; ticket and hours verifiable; pairs with Turtle Lake cable car.",
+   "priority": 3,
+   "status": "proposed"
   }
  ]
 }
