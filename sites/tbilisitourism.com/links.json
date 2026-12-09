@@ -127,6 +127,13 @@
     "url": "https://www.getyourguide.com/s/?q=Uplistsikhe+Gori+day+trip+from+Tbilisi",
     "provider": "GetYourGuide"
    }
+  ],
+  "/things-to-see/georgian-national-museum": [
+   {
+    "label": "See tours including the National Museum",
+    "url": "https://www.getyourguide.com/s/?q=Georgian+National+Museum+Tbilisi",
+    "provider": "GetYourGuide"
+   }
   ]
  }
 }

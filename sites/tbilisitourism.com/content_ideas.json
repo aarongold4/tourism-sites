@@ -80,7 +80,7 @@
    "search_phrase": "georgian national museum tbilisi",
    "why": "Two-day itinerary sends readers there with no page; tickets and hours are verifiable on the official site.",
    "priority": 2,
-   "status": "drafted",
+   "status": "published",
    "booking_links": [
     {
      "label": "See tours including the National Museum",
@@ -88,7 +88,9 @@
      "provider": "GetYourGuide"
     }
    ],
-   "drafted": "2026-12-08"
+   "drafted": "2026-12-08",
+   "published_url": "https://tbilisitourism.com/things-to-see/georgian-national-museum",
+   "published": "2026-12-09"
   },
   {
    "id": "tb-007",
