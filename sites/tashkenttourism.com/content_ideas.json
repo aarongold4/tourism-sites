@@ -81,7 +81,7 @@
    "search_phrase": "tashkent airport arrival",
    "why": "Getting Around covers the taxi only; arrivals, terminals, money, SIM and transfers deserve a dedicated page.",
    "priority": 3,
-   "status": "proposed"
+   "status": "drafted"
   },
   {
    "id": "tk-008",
@@ -114,7 +114,7 @@
    "search_phrase": "is tashkent safe for tourists",
    "why": "High-volume pre-trip question; no safety page on the site; ranking pages are generic forum threads and government advisories.",
    "priority": 2,
-   "status": "proposed"
+   "status": "drafted"
   },
   {
    "id": "tk-011",
@@ -125,7 +125,7 @@
    "search_phrase": "tashkent to almaty train",
    "why": "Common Central Asia overland route with no coverage on the site; results are outdated forum posts.",
    "priority": 2,
-   "status": "proposed"
+   "status": "drafted"
   },
   {
    "id": "tk-012",
@@ -135,6 +135,39 @@
    "section": "/things-to-do",
    "search_phrase": "tashkent souvenirs where to buy",
    "why": "Clear search gap. Visitors ask where to buy suzani and ceramics; the site covers Chorsu but not crafts shopping.",
+   "priority": 3,
+   "status": "proposed"
+  },
+  {
+   "id": "tk-013",
+   "date": "2026-12-09",
+   "title": "Tashkent in Winter: Weather, What's Open and Ski Days at Amirsoy",
+   "path": "/plan-your-trip/tashkent-in-winter",
+   "section": "/plan-your-trip",
+   "search_phrase": "tashkent in winter",
+   "why": "Seasonal search peaks December–February; When to Visit covers winter in a line, and Amirsoy ski passes and New Year closures are not covered anywhere on the site.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "tk-014",
+   "date": "2026-12-09",
+   "title": "Vegetarian and Vegan Eating in Tashkent",
+   "path": "/food-and-drink/vegetarian-tashkent",
+   "section": "/food-and-drink",
+   "search_phrase": "vegetarian food tashkent",
+   "why": "Frequent traveller question in a meat-heavy cuisine; the site's food pages assume meat eaters and nothing tells vegetarians which dishes and restaurants work.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "tk-015",
+   "date": "2026-12-09",
+   "title": "Tashkent Botanical Garden and Japanese Garden",
+   "path": "/things-to-do/botanical-and-japanese-gardens",
+   "section": "/things-to-do",
+   "search_phrase": "tashkent japanese garden",
+   "why": "Popular spring and autumn outings that rank for local-interest searches; no green-space page on the site.",
    "priority": 3,
    "status": "proposed"
   }
