@@ -114,7 +114,8 @@
    "search_phrase": "is tashkent safe for tourists",
    "why": "High-volume pre-trip question; no safety page on the site; ranking pages are generic forum threads and government advisories.",
    "priority": 2,
-   "status": "drafted"
+   "status": "published",
+   "published_url": "https://tashkenttourism.com/plan-your-trip/is-tashkent-safe"
   },
   {
    "id": "tk-011",
