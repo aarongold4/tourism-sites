@@ -81,7 +81,8 @@
    "search_phrase": "tashkent airport arrival",
    "why": "Getting Around covers the taxi only; arrivals, terminals, money, SIM and transfers deserve a dedicated page.",
    "priority": 3,
-   "status": "drafted"
+   "status": "published",
+   "published_url": "https://tashkenttourism.com/plan-your-trip/tashkent-airport"
   },
   {
    "id": "tk-008",
