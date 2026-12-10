@@ -86,7 +86,13 @@
    "search_phrase": "skiing north macedonia",
    "why": "Seasonal search peak December–March; the site has a Mavrovo ski hotels page but no guide to the resorts, lifts and passes.",
    "priority": 1,
-   "status": "proposed"
+   "status": "drafted",
+   "booking_link_on_publish": {
+    "route": "/things-to-do/skiing",
+    "label": "See ski trips from Skopje",
+    "url": "https://www.getyourguide.com/s/?q=North+Macedonia+skiing",
+    "provider": "GetYourGuide"
+   }
   },
   {
    "id": "nm-024",
@@ -108,7 +114,7 @@
    "search_phrase": "skopje to thessaloniki",
    "why": "Common route for travelers flying into Thessaloniki; not covered beyond a one-line mention.",
    "priority": 2,
-   "status": "proposed"
+   "status": "drafted"
   },
   {
    "id": "nm-026",
@@ -143,6 +149,50 @@
    "section": "/destinations",
    "search_phrase": "kratovo north macedonia",
    "why": "Distinctive town with medieval towers and bridges; no page on the site.",
+   "priority": 3,
+   "status": "drafted"
+  },
+  {
+   "id": "nm-029",
+   "date": "2026-12-10",
+   "title": "Skopje to Pristina by Bus",
+   "path": "/plan/skopje-to-pristina",
+   "section": "/plan",
+   "search_phrase": "skopje to pristina bus",
+   "why": "Common cross-border hop (about 2 hours) that /plan/getting-there mentions but no page covers in detail.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "nm-030",
+   "date": "2026-12-10",
+   "title": "Climbing Mount Korab: Routes, Permits and the September Ascent",
+   "path": "/things-to-do/korab-hike",
+   "section": "/things-to-do",
+   "search_phrase": "mount korab hike",
+   "why": "The country's highest peak is a high-intent hiking search; /destinations/mavrovo only mentions it in passing.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "nm-031",
+   "date": "2026-12-10",
+   "title": "Ohrid in Winter: What's Open and Is It Worth It",
+   "path": "/ohrid/ohrid-in-winter",
+   "section": "/ohrid",
+   "search_phrase": "ohrid in winter",
+   "why": "Off-season searches for Ohrid are common and the site has no winter-specific guide.",
+   "priority": 3,
+   "status": "proposed"
+  },
+  {
+   "id": "nm-032",
+   "date": "2026-12-10",
+   "title": "Skopje to Belgrade: Bus, Train and Driving",
+   "path": "/plan/skopje-to-belgrade",
+   "section": "/plan",
+   "search_phrase": "skopje to belgrade bus",
+   "why": "Major regional route listed on /plan/getting-there without timetable detail.",
    "priority": 3,
    "status": "proposed"
   }
