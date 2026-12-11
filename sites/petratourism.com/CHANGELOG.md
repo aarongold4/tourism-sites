@@ -1,5 +1,9 @@
 # petratourism.com changelog
 
+## 2026-12-10 — affiliate-readiness fixes (approved by the site owner)
+- /itineraries/seven-days-jordan: "the 10-day Jordan loop (coming soon) adds" → "a 10-day Jordan loop adds". No 10-day itinerary page exists; removed the placeholder promise before affiliate applications. Exact single-occurrence replacement in the app bundle.
+- /affiliate-disclosure: "funded primarily by reader bookings made through affiliate links" → "funded by advertising and by reader bookings made through affiliate links". The site had no affiliate tracking IDs yet, so the old wording overstated the funding source. Exact single-occurrence replacement.
+
 ## 2026-11-24 — fee fixes (approved by the site owner)
 - /getting-there/kings-highway: Mount Nebo "Free entry with Jordan Pass, 2 JOD without" → "Entry is 3 JOD for foreign visitors, paid at the gate (as of Nov 2026)". Source: Jordan Tourism Board entrance fees, https://international.visitjordan.com/page/17/entrance-fees/ (Mount Nebo 3 JD foreigners). The Jordan Pass claim was dropped: Mount Nebo isn't listed on https://jordanpass.jo.
 - King's Highway stops list: Mount Nebo "Free with Jordan Pass" → "Entry 3 JOD for foreign visitors (as of Nov 2026)". Same sources.

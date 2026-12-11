@@ -2,6 +2,9 @@
 
 Fact fixes to the compiled app (`app/assets/index-*.js`) are exact single-occurrence string replacements (CLAUDE.md rule 3).
 
+## 2026-12-10 — affiliate-readiness additions (approved by the site owner)
+- /affiliate-disclosure and /contact: added fuller sections via site.json `append` (how affiliate links and tracking cookies work, what commissions don't buy, advertising; what to write about, what we can't help with, privacy). The page was 87 words and the contact page 129. No change to the app bundle. Site contact stays hello@northmacedoniatourism.com.
+
 ## 2026-12-03 — weekly audit
 
 - **/culture/mother-teresa** — "Opened in 2010 on Macedonia Street" → "Opened in 2009 on Macedonia Street". The Memorial House opened on 30 January 2009. Sources: https://balkaninsight.com/2009/01/30/macedonia-opens-mother-teresa-house/ (via https://en.wikipedia.org/wiki/Memorial_House_of_Mother_Teresa), https://www.euronews.com/travel/2015/12/07/skopje-remembers-mother-teresa
