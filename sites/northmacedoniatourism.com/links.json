@@ -190,6 +190,13 @@
     "url": "https://www.getyourguide.com/s/?q=Kratovo",
     "provider": "GetYourGuide"
    }
+  ],
+  "/things-to-do/skiing": [
+   {
+    "label": "See ski trips from Skopje",
+    "url": "https://www.getyourguide.com/s/?q=North+Macedonia+skiing",
+    "provider": "GetYourGuide"
+   }
   ]
  }
 }

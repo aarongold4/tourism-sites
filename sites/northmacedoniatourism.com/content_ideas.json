@@ -86,13 +86,9 @@
    "search_phrase": "skiing north macedonia",
    "why": "Seasonal search peak December–March; the site has a Mavrovo ski hotels page but no guide to the resorts, lifts and passes.",
    "priority": 1,
-   "status": "drafted",
-   "booking_link_on_publish": {
-    "route": "/things-to-do/skiing",
-    "label": "See ski trips from Skopje",
-    "url": "https://www.getyourguide.com/s/?q=North+Macedonia+skiing",
-    "provider": "GetYourGuide"
-   }
+   "status": "published",
+   "draft_file": "pages/skiing.json",
+   "published_url": "https://northmacedoniatourism.com/things-to-do/skiing"
   },
   {
    "id": "nm-024",
