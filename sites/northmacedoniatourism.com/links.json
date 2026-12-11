@@ -183,6 +183,13 @@
     "url": "https://www.getyourguide.com/s/?q=Bitola+Heraclea",
     "provider": "GetYourGuide"
    }
+  ],
+  "/destinations/kratovo": [
+   {
+    "label": "See Kratovo tours",
+    "url": "https://www.getyourguide.com/s/?q=Kratovo",
+    "provider": "GetYourGuide"
+   }
   ]
  }
 }
