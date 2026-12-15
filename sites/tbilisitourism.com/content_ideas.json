@@ -43,9 +43,10 @@
    "path": "/getting-there/tbilisi-to-baku",
    "section": "/getting-there",
    "search_phrase": "tbilisi to baku",
-   "why": "Promised on the getting-there hub alongside Yerevan; check land-border status for Azerbaijan first. Held 2026-12-08: confirm the Azerbaijan land border/train status from an official source before drafting.",
+   "why": "Promised on the getting-there hub; train reopened May 2026 for visa-free nationalities only, and ranking pages miss that. On publish, re-check the land-border decree (current one expires 2 Jan 2027).",
    "priority": 2,
-   "status": "proposed"
+   "status": "drafted",
+   "drafted": "2026-12-15"
   },
   {
    "id": "tb-005",
@@ -157,7 +158,15 @@
    "search_phrase": "borjomi day trip from tbilisi",
    "why": "Day-trips hub names Borjomi as a planned extension; spa park plus the Kukushka train restart give it fresh demand.",
    "priority": 2,
-   "status": "proposed"
+   "status": "drafted",
+   "drafted": "2026-12-15",
+   "booking_links": [
+    {
+     "label": "See Borjomi day trips",
+     "url": "https://www.getyourguide.com/s/?q=Borjomi+day+trip+from+Tbilisi",
+     "provider": "GetYourGuide"
+    }
+   ]
   },
   {
    "id": "tb-012",
@@ -168,7 +177,15 @@
    "search_phrase": "chronicle of georgia tbilisi",
    "why": "One of the most-searched Tbilisi sights with no page on the site; free, easy to verify, pairs with the Tbilisi Sea.",
    "priority": 3,
-   "status": "proposed"
+   "status": "drafted",
+   "drafted": "2026-12-15",
+   "booking_links": [
+    {
+     "label": "See tours including the Chronicle of Georgia",
+     "url": "https://www.getyourguide.com/s/?q=Chronicle+of+Georgia+Tbilisi+tour",
+     "provider": "GetYourGuide"
+    }
+   ]
   },
   {
    "id": "tb-013",
@@ -178,6 +195,39 @@
    "section": "/things-to-see",
    "search_phrase": "tbilisi ethnographic museum",
    "why": "Linked from the National Museum draft as a branch worth adding; ticket and hours verifiable; pairs with Turtle Lake cable car.",
+   "priority": 3,
+   "status": "proposed"
+  },
+  {
+   "id": "tb-014",
+   "date": "2026-12-15",
+   "title": "Sighnaghi day trip from Tbilisi",
+   "path": "/day-trips/sighnaghi",
+   "section": "/day-trips",
+   "search_phrase": "sighnaghi day trip from tbilisi",
+   "why": "Results are mostly tour sellers; the Kakheti page covers the region but not a town-level plan. Must stay distinct from /day-trips/kakheti-wine-region.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "tb-015",
+   "date": "2026-12-15",
+   "title": "Tbilisi with kids",
+   "path": "/plan/tbilisi-with-kids",
+   "section": "/plan",
+   "search_phrase": "tbilisi with kids",
+   "why": "Only thin listicles rank; the site has no family page, and water park, cable cars and puppet theatre details are verifiable.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "tb-016",
+   "date": "2026-12-15",
+   "title": "Tbilisi nightlife: clubs, bars and door policy",
+   "path": "/food-and-wine/nightlife",
+   "section": "/food-and-wine",
+   "search_phrase": "tbilisi nightlife",
+   "why": "High-interest topic with only a wine-bar page on the site; check current club status and entry rules before drafting.",
    "priority": 3,
    "status": "proposed"
   }

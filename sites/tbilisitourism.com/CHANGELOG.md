@@ -25,3 +25,28 @@ No fact changes. Checked (ISO week 50 rotation): /hotels, /food-and-wine, /day-t
 - Tbilisoba in October (/plan/best-time-to-visit): confirmed, 3–4 Oct 2026 — https://sovanews.tv/en/2026/09/22/tbilisoba-city-festival-to-take-place-on-october-3-4-across-five-locations/
 - Dry Bridge market "daily, mid-morning to late afternoon": consistent with 10:00–17:00 daily — https://wander-lush.org/dry-bridge-market-tbilisi-flea-market/
 - Tbilisi–Yerevan train 371 times: verified against South Caucasus Railway on 3 Dec 2026 (page written that day); not re-checked.
+
+## 2026-12-15 — weekly audit
+
+Checked (ISO week 51 rotation): /hotels, /history, /things-to-see/sulfur-baths, /tours/free-walking-tours, /itineraries/one-day-tbilisi, /privacy, /plan/best-time-to-visit, /history/soviet-tbilisi, /plan/tbilisi-in-winter. Related errors found on other pages were fixed too.
+
+- **Narikala Fortress: "walls and grounds are open and free" → fortress closed for restoration since late 2023, no reopening date as of autumn 2026; ridge path and viewpoints open.** Changed in 15 places on /things-to-see/narikala-fortress, /things-to-see, /itineraries, /itineraries/one-day-tbilisi, and once on /plan/tbilisi-in-winter.
+  - https://mytbilisi.ge/places/narikala (checked 25 Sep 2026)
+  - https://visit-tbilisi.com/narikala-fortress/ (updated 11 Oct 2026)
+  - https://thegeorgianguide.com/destinations/things-to-do-tbilisi/ (Sep 2026)
+  - https://wander-lush.org/narikala-fortress-tbilisi-georgia/ (14 Mar 2026)
+  - Conflict: visit-tbilisi.com says St Nicholas Church is open, tbilisilocalguide.com says it is not; the page now says not to count on it.
+- **Tbilisi–Baku: "overnight train and buses", open to all → train only for Azerbaijani citizens and visa-free nationalities; land border otherwise closed to arrivals.** Changed in 4 places on /getting-there and /getting-there/by-train, and once on /plan/visa-and-entry-requirements.
+  - https://migration.gov.az/en/news_detail/16833 (State Migration Service of Azerbaijan, 26 May 2026)
+  - https://report.az/en/domestic-politics/azerbaijan-extends-special-quarantine-regime-until-january-2027 (17 Sep 2026; closure runs to 2 Jan 2027)
+  - https://www.gov.uk/foreign-travel-advice/azerbaijan/entry-requirements (updated 26 Nov 2026)
+- **Batumi train "five hours" / "five-hour" → "four" in 3 leftover places** (the /getting-there/by-train lede and description, and the /georgia/batumi description). Sources as logged on 2026-12-01.
+- **Sulfur bath prices (/things-to-see/sulfur-baths): private rooms "from about 50 GEL … 100–200+" → "from about 70 GEL … 150–300, Chreli Abano from about 130 and most from 200"; public 5–10 → 6–10 GEL; kisa 10–25 → 10–30 GEL.**
+  - https://thegeorgianguide.com/culture/tbilisi-sulfur-baths-guide/ (prices read 3 Dec 2026)
+  - https://sunnygeorgia.travel/blog/en/tbilisi-sulfur-baths-abanotubani-guide (updated 19 Nov 2026)
+- **Rustaveli church (/history/soviet-tbilisi): "a medieval church" → "an early-1900s church".** Kashveti was built 1904–1910.
+  - https://en.wikipedia.org/wiki/Kashveti_Church
+- **/plan/tbilisi-in-winter:** Christmas tree and village dates added (lit 13 Dec, village to 14 Jan); Kukushka train "expected to restart this winter" → not run since 2020, restart planned for end of December; Bakuriani opening "around 19–20 December" → 20 December.
+  - https://georgiatoday.ge/tbilisi-to-light-main-christmas-tree-and-citywide-illuminations-on-december-13-under-slogan-tbilisi-full-of-traditions/ (9 Dec 2026)
+  - https://sputnik-georgia.com/20261210/borjom-bakurianis-istoriuli-kukuska-matarebeli-tavis-marsruts-daubrundeba-302156527.html (10 Dec 2026, quoting Georgian Railway)
+  - https://mta.ski/en/news/skiseason2027 (9 Oct 2026)
