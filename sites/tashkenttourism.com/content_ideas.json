@@ -139,7 +139,7 @@
    "search_phrase": "tashkent souvenirs where to buy",
    "why": "Clear search gap. Visitors ask where to buy suzani and ceramics; the site covers Chorsu but not crafts shopping.",
    "priority": 3,
-   "status": "proposed"
+   "status": "drafted"
   },
   {
    "id": "tk-013",
@@ -150,7 +150,7 @@
    "search_phrase": "tashkent in winter",
    "why": "Seasonal search peaks December–February; When to Visit covers winter in a line, and Amirsoy ski passes and New Year closures are not covered anywhere on the site.",
    "priority": 2,
-   "status": "proposed"
+   "status": "drafted"
   },
   {
    "id": "tk-014",
@@ -161,7 +161,7 @@
    "search_phrase": "vegetarian food tashkent",
    "why": "Frequent traveller question in a meat-heavy cuisine; the site's food pages assume meat eaters and nothing tells vegetarians which dishes and restaurants work.",
    "priority": 2,
-   "status": "proposed"
+   "status": "drafted"
   },
   {
    "id": "tk-015",
@@ -171,6 +171,39 @@
    "section": "/things-to-do",
    "search_phrase": "tashkent japanese garden",
    "why": "Popular spring and autumn outings that rank for local-interest searches; no green-space page on the site.",
+   "priority": 3,
+   "status": "proposed"
+  },
+  {
+   "id": "tk-016",
+   "date": "2026-12-16",
+   "title": "Navruz in Tashkent: Dates, Events and What Closes",
+   "path": "/plan-your-trip/navruz-in-tashkent",
+   "section": "/plan-your-trip",
+   "search_phrase": "navruz tashkent 2027",
+   "why": "Seasonal: Navruz is 21 March 2027 and the site has no page on it; spring is the peak booking season. Needs the 2027 days-off decree first.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "tk-017",
+   "date": "2026-12-16",
+   "title": "Tashkent with Kids",
+   "path": "/things-to-do/tashkent-with-kids",
+   "section": "/things-to-do",
+   "search_phrase": "things to do in tashkent with kids",
+   "why": "No family page on the site, though the Railway Museum, Magic City and the metro are already mentioned across it.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "tk-018",
+   "date": "2026-12-16",
+   "title": "Can You Drink the Tap Water in Tashkent? Health and Pharmacies",
+   "path": "/plan-your-trip/health-and-tap-water",
+   "section": "/plan-your-trip",
+   "search_phrase": "can you drink tap water in tashkent",
+   "why": "Common pre-trip question; the safety page covers medicines rules but not water, stomach problems, pharmacies or clinics.",
    "priority": 3,
    "status": "proposed"
   }
