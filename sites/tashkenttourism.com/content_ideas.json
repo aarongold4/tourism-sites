@@ -163,7 +163,8 @@
    "search_phrase": "vegetarian food tashkent",
    "why": "Frequent traveller question in a meat-heavy cuisine; the site's food pages assume meat eaters and nothing tells vegetarians which dishes and restaurants work.",
    "priority": 2,
-   "status": "drafted"
+   "status": "published",
+   "published_url": "https://tashkenttourism.com/food-and-drink/vegetarian-tashkent"
   },
   {
    "id": "tk-015",
