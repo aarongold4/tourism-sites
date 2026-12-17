@@ -160,6 +160,13 @@
     "url": "https://www.getyourguide.com/s/?q=Borjomi+day+trip+from+Tbilisi",
     "provider": "GetYourGuide"
    }
+  ],
+  "/things-to-see/chronicle-of-georgia": [
+   {
+    "label": "See tours including the Chronicle of Georgia",
+    "url": "https://www.getyourguide.com/s/?q=Chronicle+of+Georgia+Tbilisi+tour",
+    "provider": "GetYourGuide"
+   }
   ]
  }
 }

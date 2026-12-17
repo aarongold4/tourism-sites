@@ -180,7 +180,7 @@
    "search_phrase": "chronicle of georgia tbilisi",
    "why": "One of the most-searched Tbilisi sights with no page on the site; free, easy to verify, pairs with the Tbilisi Sea.",
    "priority": 3,
-   "status": "drafted",
+   "status": "published",
    "drafted": "2026-12-15",
    "booking_links": [
     {
@@ -188,7 +188,9 @@
      "url": "https://www.getyourguide.com/s/?q=Chronicle+of+Georgia+Tbilisi+tour",
      "provider": "GetYourGuide"
     }
-   ]
+   ],
+   "published_url": "https://tbilisitourism.com/things-to-see/chronicle-of-georgia",
+   "published": "2026-12-17"
   },
   {
    "id": "tb-013",
