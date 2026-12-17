@@ -153,6 +153,13 @@
     "url": "https://www.getyourguide.com/s/?q=Gudauri+ski+day+trip+from+Tbilisi",
     "provider": "GetYourGuide"
    }
+  ],
+  "/day-trips/borjomi": [
+   {
+    "label": "See Borjomi day trips",
+    "url": "https://www.getyourguide.com/s/?q=Borjomi+day+trip+from+Tbilisi",
+    "provider": "GetYourGuide"
+   }
   ]
  }
 }

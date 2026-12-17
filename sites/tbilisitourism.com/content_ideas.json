@@ -159,7 +159,7 @@
    "search_phrase": "borjomi day trip from tbilisi",
    "why": "Day-trips hub names Borjomi as a planned extension; spa park plus the Kukushka train restart give it fresh demand.",
    "priority": 2,
-   "status": "drafted",
+   "status": "published",
    "drafted": "2026-12-15",
    "booking_links": [
     {
@@ -167,7 +167,9 @@
      "url": "https://www.getyourguide.com/s/?q=Borjomi+day+trip+from+Tbilisi",
      "provider": "GetYourGuide"
     }
-   ]
+   ],
+   "published": "2026-12-17",
+   "published_url": "https://tbilisitourism.com/day-trips/borjomi"
   },
   {
    "id": "tb-012",
