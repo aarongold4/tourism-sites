@@ -148,6 +148,13 @@
     "url": "https://www.getyourguide.com/s/?q=Tashkent+museum+tour",
     "provider": "GetYourGuide"
    }
+  ],
+  "/things-to-do/shopping-and-souvenirs": [
+   {
+    "label": "Tashkent market and craft tours",
+    "url": "https://www.getyourguide.com/s/?q=Tashkent+Chorsu+Bazaar+tour",
+    "provider": "GetYourGuide"
+   }
   ]
  }
 }
