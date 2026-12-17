@@ -99,7 +99,9 @@
    "search_phrase": "skopje to sofia bus",
    "why": "High-volume cross-border transport search with no dedicated page; aggregators disagree on times.",
    "priority": 2,
-   "status": "proposed"
+   "status": "drafted",
+   "draft_file": "pages/skopje-to-sofia.json",
+   "drafted": "2026-12-17"
   },
   {
    "id": "nm-025",
@@ -164,13 +166,16 @@
   {
    "id": "nm-030",
    "date": "2026-12-10",
-   "title": "Climbing Mount Korab: Routes, Permits and the September Ascent",
+   "title": "Climbing Mount Korab: Route, Permits and the September Ascent",
    "path": "/things-to-do/korab-hike",
    "section": "/things-to-do",
    "search_phrase": "mount korab hike",
    "why": "The country's highest peak is a high-intent hiking search; /destinations/mavrovo only mentions it in passing.",
    "priority": 2,
-   "status": "proposed"
+   "status": "drafted",
+   "draft_file": "pages/korab-hike.json",
+   "drafted": "2026-12-17",
+   "note": "On publish, add links.json entry /things-to-do/korab-hike: [{\"label\":\"See guided Korab hikes\",\"url\":\"https://www.getyourguide.com/s/?q=Korab+hike\",\"provider\":\"GetYourGuide\"}] (booking_required covers /things-to-do/*; the audit rejects the entry while the page is a draft)."
   },
   {
    "id": "nm-031",
@@ -181,7 +186,9 @@
    "search_phrase": "ohrid in winter",
    "why": "Off-season searches for Ohrid are common and the site has no winter-specific guide.",
    "priority": 3,
-   "status": "proposed"
+   "status": "drafted",
+   "draft_file": "pages/ohrid-in-winter.json",
+   "drafted": "2026-12-17"
   },
   {
    "id": "nm-032",
@@ -191,6 +198,39 @@
    "section": "/plan",
    "search_phrase": "skopje to belgrade bus",
    "why": "Major regional route listed on /plan/getting-there without timetable detail.",
+   "priority": 3,
+   "status": "proposed"
+  },
+  {
+   "id": "nm-033",
+   "date": "2026-12-17",
+   "title": "Skopje to Bitola by Bus and Train",
+   "path": "/plan/skopje-to-bitola",
+   "section": "/plan",
+   "search_phrase": "skopje to bitola bus",
+   "why": "Bitola is the second city and the base for Heraclea and Pelister; the site has no transport page for the route and the train still runs.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "nm-034",
+   "date": "2026-12-17",
+   "title": "Demir Kapija: Canyon, Climbing and Wineries",
+   "path": "/destinations/demir-kapija",
+   "section": "/destinations",
+   "search_phrase": "demir kapija",
+   "why": "Popular climbing and wine stop on the Skopje–Thessaloniki motorway with no page on the site.",
+   "priority": 3,
+   "status": "proposed"
+  },
+  {
+   "id": "nm-035",
+   "date": "2026-12-17",
+   "title": "Skopje Aqueduct and Ancient Skupi",
+   "path": "/skopje/aqueduct-skupi",
+   "section": "/skopje",
+   "search_phrase": "skopje aqueduct",
+   "why": "Two free historic sites on the edge of Skopje that visitors search for; neither has a page.",
    "priority": 3,
    "status": "proposed"
   }
