@@ -45,8 +45,9 @@
    "search_phrase": "tbilisi to baku",
    "why": "Promised on the getting-there hub; train reopened May 2026 for visa-free nationalities only, and ranking pages miss that. On publish, re-check the land-border decree (current one expires 2 Jan 2027).",
    "priority": 2,
-   "status": "drafted",
-   "drafted": "2026-12-15"
+   "status": "published",
+   "drafted": "2026-12-15",
+   "published_url": "https://tbilisitourism.com/getting-there/tbilisi-to-baku"
   },
   {
    "id": "tb-005",
