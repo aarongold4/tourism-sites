@@ -50,3 +50,13 @@ Checked (ISO week 51 rotation): /hotels, /history, /things-to-see/sulfur-baths, 
   - https://georgiatoday.ge/tbilisi-to-light-main-christmas-tree-and-citywide-illuminations-on-december-13-under-slogan-tbilisi-full-of-traditions/ (9 Dec 2026)
   - https://sputnik-georgia.com/20261210/borjom-bakurianis-istoriuli-kukuska-matarebeli-tavis-marsruts-daubrundeba-302156527.html (10 Dec 2026, quoting Georgian Railway)
   - https://mta.ski/en/news/skiseason2027 (9 Oct 2026)
+
+## 2026-12-22 — weekly audit
+
+Checked (ISO week 52 rotation): /things-to-see, /georgia, /things-to-see/old-town, /tours/private, /itineraries/two-days-tbilisi, /terms, /plan/money-currency, /georgia/batumi, /plan/sim-cards-esim.
+
+- **Cellfie All Unlimited (/plan/sim-cards-esim): "3 / 10 / 19 / 39 GEL … 1 / 7 / 14 / 30 days" → "10 / 19 / 39 GEL … 7 / 14 / 30 days"; the note about a non-renewing 1-day bundle now says there is no longer a 1-day option.**
+  - https://cellfie.ge/en/kvelaferi-ulimito (Cellfie, read 22 Dec 2026)
+  - https://cellfie.ge/en/private-customers/news/akhali-tarifebi-qvelaferi-ulimito-selfisgan (27 Feb 2026)
+- Confirmed, no change: Magti Welcome 30/15 and data packs (magticom.ge), Cellfie 16 GB/40 GB packs (cellfie.ge/en/interneti), Holafly US$27.50–76.50, Airalo Georgia-only 1 GB/3 days US$4.50; Liberty Square → Avlabari is one metro stop; Tbilisi–Batumi flights ~45 min (Georgian Airways, 3–4 a week) — https://georgiatoday.ge/georgian-airways-launches-tbilisi-batumi-flights-operates-four-times-a-week/
+- Not changed, flagged for Aaron: Gergeti 4x4 "20 GEL per person, cash only" (/day-trips/kazbegi, /plan/money-currency). thegeorgianguide.com (Nov 2026) agrees; sunnygeorgia.travel (Nov 2026) quotes 20–40 GEL per vehicle one way. Not a confirmed change, so left as is.
