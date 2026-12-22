@@ -99,9 +99,11 @@
    "search_phrase": "skopje to sofia bus",
    "why": "High-volume cross-border transport search with no dedicated page; aggregators disagree on times.",
    "priority": 2,
-   "status": "drafted",
+   "status": "published",
    "draft_file": "pages/skopje-to-sofia.json",
-   "drafted": "2026-12-17"
+   "drafted": "2026-12-17",
+   "published_url": "https://northmacedoniatourism.com/plan/skopje-to-sofia",
+   "published": "2026-12-22"
   },
   {
    "id": "nm-025",
