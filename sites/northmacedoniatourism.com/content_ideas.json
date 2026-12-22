@@ -186,9 +186,11 @@
    "search_phrase": "ohrid in winter",
    "why": "Off-season searches for Ohrid are common and the site has no winter-specific guide.",
    "priority": 3,
-   "status": "drafted",
+   "status": "published",
    "draft_file": "pages/ohrid-in-winter.json",
-   "drafted": "2026-12-17"
+   "drafted": "2026-12-17",
+   "published": "2026-12-22",
+   "published_url": "https://northmacedoniatourism.com/ohrid/ohrid-in-winter"
   },
   {
    "id": "nm-032",
