@@ -197,6 +197,13 @@
     "url": "https://www.getyourguide.com/s/?q=North+Macedonia+skiing",
     "provider": "GetYourGuide"
    }
+  ],
+  "/things-to-do/korab-hike": [
+   {
+    "label": "See guided Korab hikes",
+    "url": "https://www.getyourguide.com/s/?q=Korab+hike",
+    "provider": "GetYourGuide"
+   }
   ]
  }
 }

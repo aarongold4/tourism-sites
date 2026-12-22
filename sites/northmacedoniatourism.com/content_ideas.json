@@ -174,10 +174,11 @@
    "search_phrase": "mount korab hike",
    "why": "The country's highest peak is a high-intent hiking search; /destinations/mavrovo only mentions it in passing.",
    "priority": 2,
-   "status": "drafted",
+   "status": "published",
    "draft_file": "pages/korab-hike.json",
    "drafted": "2026-12-17",
-   "note": "On publish, add links.json entry /things-to-do/korab-hike: [{\"label\":\"See guided Korab hikes\",\"url\":\"https://www.getyourguide.com/s/?q=Korab+hike\",\"provider\":\"GetYourGuide\"}] (booking_required covers /things-to-do/*; the audit rejects the entry while the page is a draft)."
+   "published_url": "https://northmacedoniatourism.com/things-to-do/korab-hike",
+   "published": "2026-12-22"
   },
   {
    "id": "nm-031",
