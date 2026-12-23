@@ -105,7 +105,7 @@
    "search_phrase": "fabrika tbilisi",
    "why": "Itineraries route readers through Fabrika with no dedicated page.",
    "priority": 3,
-   "status": "drafted",
+   "status": "published",
    "drafted": "2026-12-22",
    "booking_links": [
     {
@@ -113,7 +113,9 @@
      "url": "https://www.getyourguide.com/s/?q=Tbilisi+walking+tour+Fabrika",
      "provider": "GetYourGuide"
     }
-   ]
+   ],
+   "published": "2026-12-23",
+   "published_url": "https://tbilisitourism.com/things-to-see/fabrika"
   },
   {
    "id": "tb-008",

@@ -179,6 +179,13 @@
     "url": "https://www.getyourguide.com/s/?q=Sighnaghi+Bodbe+wine+tasting",
     "provider": "GetYourGuide"
    }
+  ],
+  "/things-to-see/fabrika": [
+   {
+    "label": "See Tbilisi walking tours",
+    "url": "https://www.getyourguide.com/s/?q=Tbilisi+walking+tour+Fabrika",
+    "provider": "GetYourGuide"
+   }
   ]
  }
 }
