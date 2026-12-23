@@ -167,6 +167,18 @@
     "url": "https://www.getyourguide.com/s/?q=Chronicle+of+Georgia+Tbilisi+tour",
     "provider": "GetYourGuide"
    }
+  ],
+  "/day-trips/sighnaghi": [
+   {
+    "label": "See Sighnaghi day trips",
+    "url": "https://www.getyourguide.com/s/?q=Sighnaghi+day+trip+from+Tbilisi",
+    "provider": "GetYourGuide"
+   },
+   {
+    "label": "Sighnaghi + Bodbe + wine tasting tours",
+    "url": "https://www.getyourguide.com/s/?q=Sighnaghi+Bodbe+wine+tasting",
+    "provider": "GetYourGuide"
+   }
   ]
  }
 }

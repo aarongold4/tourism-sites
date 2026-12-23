@@ -220,7 +220,7 @@
    "search_phrase": "sighnaghi day trip from tbilisi",
    "why": "Results are mostly tour sellers; the Kakheti page covers the region but not a town-level plan. Must stay distinct from /day-trips/kakheti-wine-region.",
    "priority": 2,
-   "status": "drafted",
+   "status": "published",
    "drafted": "2026-12-22",
    "booking_links": [
     {
@@ -233,7 +233,9 @@
      "url": "https://www.getyourguide.com/s/?q=Sighnaghi+Bodbe+wine+tasting",
      "provider": "GetYourGuide"
     }
-   ]
+   ],
+   "published": "2026-12-23",
+   "published_url": "https://tbilisitourism.com/day-trips/sighnaghi"
   },
   {
    "id": "tb-015",
