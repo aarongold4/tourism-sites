@@ -186,7 +186,7 @@
    "search_phrase": "navruz tashkent 2027",
    "why": "Seasonal: Navruz is 21 March 2027 and the site has no page on it; spring is the peak booking season. Needs the 2027 days-off decree first.",
    "priority": 2,
-   "status": "proposed"
+   "status": "drafted"
   },
   {
    "id": "tk-017",
@@ -197,7 +197,7 @@
    "search_phrase": "things to do in tashkent with kids",
    "why": "No family page on the site, though the Railway Museum, Magic City and the metro are already mentioned across it.",
    "priority": 2,
-   "status": "proposed"
+   "status": "drafted"
   },
   {
    "id": "tk-018",
@@ -207,6 +207,39 @@
    "section": "/plan-your-trip",
    "search_phrase": "can you drink tap water in tashkent",
    "why": "Common pre-trip question; the safety page covers medicines rules but not water, stomach problems, pharmacies or clinics.",
+   "priority": 3,
+   "status": "drafted"
+  },
+  {
+   "id": "tk-019",
+   "date": "2026-12-23",
+   "title": "Tashkent to Samarkand: Train, Flight or Car",
+   "path": "/plan-your-trip/tashkent-to-samarkand",
+   "section": "/plan-your-trip",
+   "search_phrase": "tashkent to samarkand",
+   "why": "Highest-volume route search for the destination; the site covers Samarkand as a day trip but has no transport comparison page.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "tk-020",
+   "date": "2026-12-23",
+   "title": "Ramadan in Tashkent: What Visitors Should Know",
+   "path": "/plan-your-trip/ramadan-in-tashkent",
+   "section": "/plan-your-trip",
+   "search_phrase": "ramadan in uzbekistan tourist",
+   "why": "Ramadan 2027 runs roughly 8 Feb to 9-10 Mar; visitors ask what stays open and how to eat. Not covered.",
+   "priority": 3,
+   "status": "proposed"
+  },
+  {
+   "id": "tk-021",
+   "date": "2026-12-23",
+   "title": "Tashkent City and the New Musical Fountain",
+   "path": "/things-to-do/tashkent-city",
+   "section": "/things-to-do",
+   "search_phrase": "tashkent city park fountain",
+   "why": "The New Tashkent fountain set Guinness records in Aug 2026 and Tashkent City is a top evening outing; could merge with tk-008.",
    "priority": 3,
    "status": "proposed"
   }
