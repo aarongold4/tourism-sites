@@ -140,7 +140,16 @@
    "search_phrase": "kokino observatory",
    "why": "On UNESCO’s tentative list for North Macedonia; only a paragraph on the day-trips page.",
    "priority": 3,
-   "status": "proposed"
+   "status": "drafted",
+   "drafted": "2026-12-24",
+   "draft_file": "pages/kokino.json",
+   "links_on_publish": [
+    {
+     "label": "See Kokino tours",
+     "url": "https://www.getyourguide.com/s/?q=Kokino",
+     "provider": "GetYourGuide"
+    }
+   ]
   },
   {
    "id": "nm-028",
@@ -163,7 +172,9 @@
    "search_phrase": "skopje to pristina bus",
    "why": "Common cross-border hop (about 2 hours) that /plan/getting-there mentions but no page covers in detail.",
    "priority": 2,
-   "status": "proposed"
+   "status": "drafted",
+   "drafted": "2026-12-24",
+   "draft_file": "pages/skopje-to-pristina.json"
   },
   {
    "id": "nm-030",
@@ -215,7 +226,8 @@
    "search_phrase": "skopje to bitola bus",
    "why": "Bitola is the second city and the base for Heraclea and Pelister; the site has no transport page for the route and the train still runs.",
    "priority": 2,
-   "status": "proposed"
+   "status": "proposed",
+   "note": "2026-12-24: skipped this week. No official MŽ Transport or bus-station timetable could be reached, and aggregators disagree on bus departures (4–5 vs about 12 a day) and train frequency (1–2 vs 3 a day). Draft once mzt.mk or the station timetable can be cited."
   },
   {
    "id": "nm-034",
@@ -236,6 +248,48 @@
    "section": "/skopje",
    "search_phrase": "skopje aqueduct",
    "why": "Two free historic sites on the edge of Skopje that visitors search for; neither has a page.",
+   "priority": 3,
+   "status": "drafted",
+   "drafted": "2026-12-24",
+   "draft_file": "pages/aqueduct-skupi.json",
+   "links_on_publish": [
+    {
+     "label": "See Skopje city tours",
+     "url": "https://www.getyourguide.com/s/?q=Skopje",
+     "provider": "GetYourGuide"
+    }
+   ]
+  },
+  {
+   "id": "nm-036",
+   "date": "2026-12-24",
+   "title": "SIM Cards and eSIMs in North Macedonia",
+   "path": "/plan/sim-cards-esim",
+   "section": "/plan",
+   "search_phrase": "north macedonia sim card",
+   "why": "The country is outside EU roaming, so visitors search for local SIMs and eSIMs; /plan covers it in one sentence.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "nm-037",
+   "date": "2026-12-24",
+   "title": "Skopje to Tirana by Bus",
+   "path": "/plan/skopje-to-tirana",
+   "section": "/plan",
+   "search_phrase": "skopje to tirana bus",
+   "why": "The direct capital-to-capital route (including overnight buses) isn't covered; only Ohrid–Tirana has a page.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "nm-038",
+   "date": "2026-12-24",
+   "title": "Day Trip from Ohrid to Pogradec, Albania",
+   "path": "/ohrid/pogradec-day-trip",
+   "section": "/ohrid",
+   "search_phrase": "ohrid to pogradec",
+   "why": "A popular cross-border day trip around the lake via St. Naum; no page explains the border, transport and timing.",
    "priority": 3,
    "status": "proposed"
   }
