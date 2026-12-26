@@ -211,6 +211,13 @@
     "url": "https://www.getyourguide.com/s/?q=Kokino",
     "provider": "GetYourGuide"
    }
+  ],
+  "/skopje/aqueduct-skupi": [
+   {
+    "label": "See Skopje city tours",
+    "url": "https://www.getyourguide.com/s/?q=Skopje",
+    "provider": "GetYourGuide"
+   }
   ]
  }
 }

@@ -247,7 +247,7 @@
    "search_phrase": "skopje aqueduct",
    "why": "Two free historic sites on the edge of Skopje that visitors search for; neither has a page.",
    "priority": 3,
-   "status": "drafted",
+   "status": "published",
    "drafted": "2026-12-24",
    "draft_file": "pages/aqueduct-skupi.json",
    "links_on_publish": [
@@ -256,7 +256,9 @@
      "url": "https://www.getyourguide.com/s/?q=Skopje",
      "provider": "GetYourGuide"
     }
-   ]
+   ],
+   "published": "2026-12-26",
+   "published_url": "https://northmacedoniatourism.com/skopje/aqueduct-skupi"
   },
   {
    "id": "nm-036",
