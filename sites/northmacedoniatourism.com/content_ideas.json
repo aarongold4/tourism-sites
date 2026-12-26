@@ -140,16 +140,12 @@
    "search_phrase": "kokino observatory",
    "why": "On UNESCO’s tentative list for North Macedonia; only a paragraph on the day-trips page.",
    "priority": 3,
-   "status": "drafted",
+   "status": "published",
    "drafted": "2026-12-24",
    "draft_file": "pages/kokino.json",
-   "links_on_publish": [
-    {
-     "label": "See Kokino tours",
-     "url": "https://www.getyourguide.com/s/?q=Kokino",
-     "provider": "GetYourGuide"
-    }
-   ]
+   "published": "2026-12-26",
+   "published_url": "https://northmacedoniatourism.com/destinations/kokino",
+   "note": "Published 2026-12-26 from the approved draft; facts re-verified 2026-12-26 (unverifiable ticket price, taxi fare and drive distance removed)."
   },
   {
    "id": "nm-028",

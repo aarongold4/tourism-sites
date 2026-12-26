@@ -204,6 +204,13 @@
     "url": "https://www.getyourguide.com/s/?q=Korab+hike",
     "provider": "GetYourGuide"
    }
+  ],
+  "/destinations/kokino": [
+   {
+    "label": "See Kokino tours",
+    "url": "https://www.getyourguide.com/s/?q=Kokino",
+    "provider": "GetYourGuide"
+   }
   ]
  }
 }
