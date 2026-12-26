@@ -172,9 +172,11 @@
    "search_phrase": "skopje to pristina bus",
    "why": "Common cross-border hop (about 2 hours) that /plan/getting-there mentions but no page covers in detail.",
    "priority": 2,
-   "status": "drafted",
+   "status": "published",
    "drafted": "2026-12-24",
-   "draft_file": "pages/skopje-to-pristina.json"
+   "draft_file": "pages/skopje-to-pristina.json",
+   "published": "2026-12-26",
+   "published_url": "https://northmacedoniatourism.com/plan/skopje-to-pristina"
   },
   {
    "id": "nm-030",
