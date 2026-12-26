@@ -186,7 +186,8 @@
    "search_phrase": "navruz tashkent 2027",
    "why": "Seasonal: Navruz is 21 March 2027 and the site has no page on it; spring is the peak booking season. Needs the 2027 days-off decree first.",
    "priority": 2,
-   "status": "drafted"
+   "status": "published",
+   "published_url": "https://tashkenttourism.com/plan-your-trip/navruz-in-tashkent"
   },
   {
    "id": "tk-017",
