@@ -155,6 +155,13 @@
     "url": "https://www.getyourguide.com/s/?q=Tashkent+Chorsu+Bazaar+tour",
     "provider": "GetYourGuide"
    }
+  ],
+  "/things-to-do/tashkent-with-kids": [
+   {
+    "label": "Tashkent family activities",
+    "url": "https://www.getyourguide.com/s/?q=Tashkent+family",
+    "provider": "GetYourGuide"
+   }
   ]
  }
 }

@@ -198,7 +198,8 @@
    "search_phrase": "things to do in tashkent with kids",
    "why": "No family page on the site, though the Railway Museum, Magic City and the metro are already mentioned across it.",
    "priority": 2,
-   "status": "drafted"
+   "status": "published",
+   "published_url": "https://tashkenttourism.com/things-to-do/tashkent-with-kids"
   },
   {
    "id": "tk-018",
