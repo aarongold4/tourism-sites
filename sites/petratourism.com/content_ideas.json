@@ -33,7 +33,7 @@
    "search_phrase": "petra great temple",
    "why": "Already linked from existing Petra pages but never written; currently a temporary redirect.",
    "priority": 1,
-   "status": "proposed"
+   "status": "drafted"
   },
   {
    "id": "2026-11-21-3",
@@ -44,7 +44,7 @@
    "search_phrase": "qasr al bint petra",
    "why": "Already linked from existing Petra pages but never written; currently a temporary redirect.",
    "priority": 1,
-   "status": "proposed"
+   "status": "drafted"
   },
   {
    "id": "2026-11-21-4",
@@ -135,6 +135,50 @@
    "section": "/things-to-do",
    "search_phrase": "petra museum",
    "why": "The museum beside the Visitor Centre is a common search with no page on the site.",
+   "priority": 2,
+   "status": "drafted"
+  },
+  {
+   "id": "2026-12-27-1",
+   "date": "2026-12-27",
+   "title": "Where to Eat in Petra and Wadi Musa",
+   "path": "/plan/where-to-eat",
+   "section": "/plan",
+   "search_phrase": "petra restaurants wadi musa",
+   "why": "Travelers search for restaurants near Petra and inside the site (Basin, Nabataean Tent); the site has no dining page beyond /jordan/food.",
+   "priority": 1,
+   "status": "proposed"
+  },
+  {
+   "id": "2026-12-27-2",
+   "date": "2026-12-27",
+   "title": "Petra Kitchen Cooking Class",
+   "path": "/things-to-do/petra-kitchen",
+   "section": "/things-to-do",
+   "search_phrase": "petra kitchen cooking class",
+   "why": "A long-running evening cooking class in Wadi Musa that ranks well in searches and is bookable; no page on the site.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "2026-12-27-3",
+   "date": "2026-12-27",
+   "title": "Wadi al-Muthlim (Siq al-Mudhlim) Trail",
+   "path": "/things-to-do/wadi-muthlim-trail",
+   "section": "/things-to-do",
+   "search_phrase": "wadi muthlim petra",
+   "why": "The Nabataean tunnel and narrow-canyon alternative to the Siq; searched by hikers, uncovered on the site (needs current PDTRA rules: guide required, flood closures).",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "2026-12-27-4",
+   "date": "2026-12-27",
+   "title": "Donkey, Camel and Horse Rides at Petra: Prices, Rules and Welfare",
+   "path": "/plan/animal-rides",
+   "section": "/plan",
+   "search_phrase": "petra donkey ride",
+   "why": "Common pre-trip question (what is included in the ticket, what rides cost, welfare concerns and the electric-cart alternative); not covered as a page.",
    "priority": 2,
    "status": "proposed"
   }
