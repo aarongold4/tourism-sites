@@ -60,3 +60,21 @@ Checked (ISO week 52 rotation): /things-to-see, /georgia, /things-to-see/old-tow
   - https://cellfie.ge/en/private-customers/news/akhali-tarifebi-qvelaferi-ulimito-selfisgan (27 Feb 2026)
 - Confirmed, no change: Magti Welcome 30/15 and data packs (magticom.ge), Cellfie 16 GB/40 GB packs (cellfie.ge/en/interneti), Holafly US$27.50–76.50, Airalo Georgia-only 1 GB/3 days US$4.50; Liberty Square → Avlabari is one metro stop; Tbilisi–Batumi flights ~45 min (Georgian Airways, 3–4 a week) — https://georgiatoday.ge/georgian-airways-launches-tbilisi-batumi-flights-operates-four-times-a-week/
 - Not changed, flagged for Aaron: Gergeti 4x4 "20 GEL per person, cash only" (/day-trips/kazbegi, /plan/money-currency). thegeorgianguide.com (Nov 2026) agrees; sunnygeorgia.travel (Nov 2026) quotes 20–40 GEL per vehicle one way. Not a confirmed change, so left as is.
+
+## 2026-12-29 — weekly audit
+
+Checked (ISO week 53 rotation): /day-trips, /day-trips/kazbegi, /things-to-see/mtatsminda, /hotels/old-town, /itineraries/three-days-tbilisi, /cookies, /plan/is-tbilisi-safe, /georgia/kutaisi, /day-trips/sighnaghi.
+
+- **Sighnaghi vans (/day-trips/sighnaghi): Tbilisi → Sighnaghi "11:00, 13:00, 15:00, 17:00 and 18:00" plus "a 09:00 van, which the municipality's timetable does not show" → "09:00, 11:00, 13:00, 15:00, 17:00 and 18:00"; "if running" hedges removed from the day plan.**
+  - https://visitsighnaghi.com/en/sighnaghi/faq (Sighnaghi municipality, read 29 Dec 2026)
+  - https://thegeorgianguide.com/destinations/sighnaghi-guide/ (Dec 2026); https://wander-lush.org/tbilisi-to-sighnaghi-telavi/ (20 Jul 2026)
+- **Breakaway regions (/plan/is-tbilisi-safe, body + FAQ): "entry from the Georgian side is prohibited" → entering from Russia is illegal under Georgian law; the UK advises against all travel; unmarked boundary lines can mean arrest.** The page had contradicted itself.
+  - https://www.gov.uk/foreign-travel-advice/georgia/regional-risks (updated 21 Dec 2026)
+- **Protests (/plan/is-tbilisi-safe, body + FAQ): "announced, largely peaceful" / "announced and predictable" → regular since November 2024, mostly evenings, at times turned into violent clashes with police; "expect [your advisory] to confirm the picture above" → "read it for the current protest situation".**
+  - https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security (updated 21 Dec 2026)
+  - https://travel.state.gov/en/international-travel/travel-advisories/destination.geo.html
+- **Mtatsminda (/things-to-see/mtatsminda): "rises 700 meters" → "rises to 770 meters".**
+  - https://georgia.travel/mtatsminda (Georgian National Tourism Administration)
+- **Kazbegi winter FAQ (/day-trips/kazbegi): "From late November to roughly mid-April the authorities close the Jvari Pass" → closes at short notice after heavy snow, mainly November to March, usually for hours and sometimes a day or more.**
+  - https://wander-lush.org/tbilisi-to-kazbegi/ (26 Sep 2026); https://thegeorgianguide.com/destinations/kazbegi-stepantsminda-guide/ (Nov 2026)
+- Not changed, flagged for Aaron: Gergeti 4x4 price (still conflicting, 20 GEL pp vs per-car rates); Kazbegi group/private tour price bands look high vs GetYourGuide listings (marketplace prices, not changed); Mtatsminda funicular "around 12 GEL" (sources say 10–12 GEL plus a 2 GEL park card); Kutaisi airport coach "three and a half to four hours" (sources 2 h 45 m–4 h).

@@ -126,7 +126,7 @@
    "search_phrase": "tbilisi botanical garden",
    "why": "Steady search demand; ticket price and hours verifiable at the garden's official site.",
    "priority": 3,
-   "status": "proposed"
+   "status": "drafted"
   },
   {
    "id": "tb-009",
@@ -273,7 +273,7 @@
    "search_phrase": "vardzia from tbilisi",
    "why": "The Georgia hub names Vardzia as a headline extension with no page; ticket, hours and the Borjomi–Akhaltsikhe route are verifiable and pair with the Borjomi page.",
    "priority": 2,
-   "status": "proposed"
+   "status": "drafted"
   },
   {
    "id": "tb-018",
@@ -284,7 +284,7 @@
    "search_phrase": "tbilisi to mestia",
    "why": "Georgia hub and FAQ promise Svaneti; \"Tbilisi to Mestia\" is a high-volume logistics query with conflicting flight and van info online.",
    "priority": 2,
-   "status": "proposed"
+   "status": "drafted"
   },
   {
    "id": "tb-019",
@@ -294,6 +294,50 @@
    "section": "/tours",
    "search_phrase": "tbilisi cooking class",
    "why": "Bookable experience with clear affiliate fit; tours section has food tours but no hands-on class page. Needs a links.json entry.",
+   "priority": 3,
+   "status": "proposed"
+  },
+  {
+   "id": "tb-020",
+   "date": "2026-12-29",
+   "title": "Bridge of Peace and Rike Park",
+   "path": "/things-to-see/bridge-of-peace",
+   "section": "/things-to-see",
+   "search_phrase": "bridge of peace tbilisi",
+   "why": "High-volume landmark query; the site mentions Rike Park only in passing.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "tb-021",
+   "date": "2026-12-29",
+   "title": "Turtle Lake and Vake Park",
+   "path": "/things-to-see/turtle-lake",
+   "section": "/things-to-see",
+   "search_phrase": "turtle lake tbilisi",
+   "why": "Popular local escape with a ropeway; no page covers it and fares/hours are checkable.",
+   "priority": 3,
+   "status": "proposed"
+  },
+  {
+   "id": "tb-022",
+   "date": "2026-12-29",
+   "title": "Tusheti from Tbilisi: the Abano Pass road and Omalo",
+   "path": "/georgia/tusheti",
+   "section": "/georgia",
+   "search_phrase": "tusheti from tbilisi",
+   "why": "Big seasonal search interest; road opening dates and 4x4 costs are published each year.",
+   "priority": 3,
+   "status": "proposed"
+  },
+  {
+   "id": "tb-023",
+   "date": "2026-12-29",
+   "title": "Tipping and etiquette in Tbilisi",
+   "path": "/plan/tipping-and-etiquette",
+   "section": "/plan",
+   "search_phrase": "tipping in georgia",
+   "why": "Frequent practical query (service charge, church dress, toasting) not covered by existing plan pages.",
    "priority": 3,
    "status": "proposed"
   }
