@@ -225,6 +225,30 @@
     "url": "https://www.getyourguide.com/s/?q=Petra+guided+tour",
     "provider": "GetYourGuide"
    }
+  ],
+  "/things-to-do/great-temple": [
+   {
+    "label": "Petra guided walking tour",
+    "url": "https://www.getyourguide.com/s/?q=Petra+guided+tour",
+    "provider": "GetYourGuide"
+   },
+   {
+    "label": "Buy Petra entry with Jordan Pass",
+    "url": "https://www.jordanpass.jo/",
+    "provider": "Jordan Pass (official)"
+   }
+  ],
+  "/things-to-do/qasr-al-bint": [
+   {
+    "label": "Petra guided walking tour",
+    "url": "https://www.getyourguide.com/s/?q=Petra+guided+tour",
+    "provider": "GetYourGuide"
+   },
+   {
+    "label": "Buy Petra entry with Jordan Pass",
+    "url": "https://www.jordanpass.jo/",
+    "provider": "Jordan Pass (official)"
+   }
   ]
  }
 }
