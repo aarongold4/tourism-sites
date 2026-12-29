@@ -213,6 +213,18 @@
     "url": "https://www.jordanpass.jo/",
     "provider": "Jordan Pass (official)"
    }
+  ],
+  "/things-to-do/petra-museum": [
+   {
+    "label": "Buy Petra entry with Jordan Pass",
+    "url": "https://www.jordanpass.jo/",
+    "provider": "Jordan Pass (official)"
+   },
+   {
+    "label": "Book a guided Petra tour",
+    "url": "https://www.getyourguide.com/s/?q=Petra+guided+tour",
+    "provider": "GetYourGuide"
+   }
   ]
  }
 }

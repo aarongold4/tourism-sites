@@ -136,7 +136,8 @@
    "search_phrase": "petra museum",
    "why": "The museum beside the Visitor Centre is a common search with no page on the site.",
    "priority": 2,
-   "status": "drafted"
+   "status": "published",
+   "published_url": "https://petratourism.com/things-to-do/petra-museum"
   },
   {
    "id": "2026-12-27-1",
