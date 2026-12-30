@@ -104,7 +104,7 @@
    "search_phrase": "minor mosque tashkent",
    "why": "Photogenic white mosque on the Ankhor canal with a site photo but no page.",
    "priority": 3,
-   "status": "proposed"
+   "status": "drafted"
   },
   {
    "id": "tk-010",
@@ -222,7 +222,7 @@
    "search_phrase": "tashkent to samarkand",
    "why": "Highest-volume route search for the destination; the site covers Samarkand as a day trip but has no transport comparison page.",
    "priority": 2,
-   "status": "proposed"
+   "status": "drafted"
   },
   {
    "id": "tk-020",
@@ -233,7 +233,7 @@
    "search_phrase": "ramadan in uzbekistan tourist",
    "why": "Ramadan 2027 runs roughly 8 Feb to 9-10 Mar; visitors ask what stays open and how to eat. Not covered.",
    "priority": 3,
-   "status": "proposed"
+   "status": "drafted"
   },
   {
    "id": "tk-021",
@@ -244,6 +244,39 @@
    "search_phrase": "tashkent city park fountain",
    "why": "The New Tashkent fountain set Guinness records in Aug 2026 and Tashkent City is a top evening outing; could merge with tk-008.",
    "priority": 3,
+   "status": "proposed"
+  },
+  {
+   "id": "tk-022",
+   "date": "2026-12-30",
+   "title": "Tashkent to Bukhara: Train, Flight or Car",
+   "path": "/plan-your-trip/tashkent-to-bukhara",
+   "section": "/plan-your-trip",
+   "search_phrase": "tashkent to bukhara",
+   "why": "Second-biggest route search after Samarkand; the site has a Bukhara day-trip page but no transport comparison.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "tk-023",
+   "date": "2026-12-30",
+   "title": "New Year in Tashkent: Events, Holidays and What Closes",
+   "path": "/plan-your-trip/new-year-in-tashkent",
+   "section": "/plan-your-trip",
+   "search_phrase": "new year in tashkent",
+   "why": "New Year is the biggest secular holiday in Uzbekistan, with fireworks, closures and metro schedule changes every year; not covered.",
+   "priority": 3,
+   "status": "proposed"
+  },
+  {
+   "id": "tk-024",
+   "date": "2026-12-30",
+   "title": "Exchanging Money and ATMs in Tashkent",
+   "path": "/plan-your-trip/atms-and-currency-exchange",
+   "section": "/plan-your-trip",
+   "search_phrase": "tashkent atm foreign card",
+   "why": "Visitors search which ATMs take foreign cards and where to change dollars; money-and-costs covers budgets but not ATMs and exchange in depth.",
+   "priority": 2,
    "status": "proposed"
   }
  ]
