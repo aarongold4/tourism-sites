@@ -284,7 +284,8 @@
    "search_phrase": "tbilisi to mestia",
    "why": "Georgia hub and FAQ promise Svaneti; \"Tbilisi to Mestia\" is a high-volume logistics query with conflicting flight and van info online.",
    "priority": 2,
-   "status": "drafted"
+   "status": "published",
+   "published_url": "https://tbilisitourism.com/georgia/svaneti"
   },
   {
    "id": "tb-019",
