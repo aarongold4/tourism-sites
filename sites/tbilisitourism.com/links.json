@@ -193,6 +193,13 @@
     "url": "https://www.getyourguide.com/s/?q=Vardzia+from+Tbilisi",
     "provider": "GetYourGuide"
    }
+  ],
+  "/things-to-see/botanical-garden": [
+   {
+    "label": "Tours that include the Botanical Garden",
+    "url": "https://www.getyourguide.com/s/?q=Tbilisi+Botanical+Garden",
+    "provider": "GetYourGuide"
+   }
   ]
  }
 }

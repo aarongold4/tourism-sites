@@ -126,7 +126,8 @@
    "search_phrase": "tbilisi botanical garden",
    "why": "Steady search demand; ticket price and hours verifiable at the garden's official site.",
    "priority": 3,
-   "status": "drafted"
+   "status": "published",
+   "published_url": "https://tbilisitourism.com/things-to-see/botanical-garden"
   },
   {
    "id": "tb-009",
