@@ -273,7 +273,8 @@
    "search_phrase": "vardzia from tbilisi",
    "why": "The Georgia hub names Vardzia as a headline extension with no page; ticket, hours and the Borjomi–Akhaltsikhe route are verifiable and pair with the Borjomi page.",
    "priority": 2,
-   "status": "drafted"
+   "status": "published",
+   "published_url": "https://tbilisitourism.com/georgia/vardzia"
   },
   {
    "id": "tb-018",

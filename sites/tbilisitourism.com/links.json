@@ -186,6 +186,13 @@
     "url": "https://www.getyourguide.com/s/?q=Tbilisi+walking+tour+Fabrika",
     "provider": "GetYourGuide"
    }
+  ],
+  "/georgia/vardzia": [
+   {
+    "label": "See Vardzia day tours",
+    "url": "https://www.getyourguide.com/s/?q=Vardzia+from+Tbilisi",
+    "provider": "GetYourGuide"
+   }
   ]
  }
 }
