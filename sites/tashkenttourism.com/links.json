@@ -162,6 +162,13 @@
     "url": "https://www.getyourguide.com/s/?q=Tashkent+family",
     "provider": "GetYourGuide"
    }
+  ],
+  "/things-to-do/minor-mosque": [
+   {
+    "label": "Book a Tashkent city tour",
+    "url": "https://www.getyourguide.com/s/?q=Minor+Mosque+Tashkent",
+    "provider": "GetYourGuide"
+   }
   ]
  }
 }
