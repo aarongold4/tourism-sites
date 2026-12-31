@@ -222,7 +222,8 @@
    "search_phrase": "tashkent to samarkand",
    "why": "Highest-volume route search for the destination; the site covers Samarkand as a day trip but has no transport comparison page.",
    "priority": 2,
-   "status": "drafted"
+   "status": "published",
+   "published_url": "https://tashkenttourism.com/plan-your-trip/tashkent-to-samarkand"
   },
   {
    "id": "tk-020",
