@@ -224,8 +224,8 @@
    "search_phrase": "skopje to bitola bus",
    "why": "Bitola is the second city and the base for Heraclea and Pelister; the site has no transport page for the route and the train still runs.",
    "priority": 2,
-   "status": "proposed",
-   "note": "2026-12-24: skipped this week. No official MŽ Transport or bus-station timetable could be reached, and aggregators disagree on bus departures (4–5 vs about 12 a day) and train frequency (1–2 vs 3 a day). Draft once mzt.mk or the station timetable can be cited."
+   "status": "drafted",
+   "note": "2026-12-24: skipped this week. No official MŽ Transport or bus-station timetable could be reached, and aggregators disagree on bus departures (4–5 vs about 12 a day) and train frequency (1–2 vs 3 a day). Draft once mzt.mk or the station timetable can be cited. 2026-12-31: drafted from MŽ Transport's official timetable (valid 13.12.2026–11.12.2027) and Transkop's own bus timetable; bus fare left out (unverified)."
   },
   {
    "id": "nm-034",
@@ -236,7 +236,8 @@
    "search_phrase": "demir kapija",
    "why": "Popular climbing and wine stop on the Skopje–Thessaloniki motorway with no page on the site.",
    "priority": 3,
-   "status": "proposed"
+   "status": "proposed",
+   "note": "2026-12-31: researched but skipped — distances, train stops, vulture presence, monument-of-nature status and winery hours could not be verified well enough."
   },
   {
    "id": "nm-035",
@@ -269,7 +270,7 @@
    "search_phrase": "north macedonia sim card",
    "why": "The country is outside EU roaming, so visitors search for local SIMs and eSIMs; /plan covers it in one sentence.",
    "priority": 2,
-   "status": "proposed"
+   "status": "drafted"
   },
   {
    "id": "nm-037",
@@ -280,7 +281,7 @@
    "search_phrase": "skopje to tirana bus",
    "why": "The direct capital-to-capital route (including overnight buses) isn't covered; only Ohrid–Tirana has a page.",
    "priority": 2,
-   "status": "proposed"
+   "status": "drafted"
   },
   {
    "id": "nm-038",
@@ -290,6 +291,39 @@
    "section": "/ohrid",
    "search_phrase": "ohrid to pogradec",
    "why": "A popular cross-border day trip around the lake via St. Naum; no page explains the border, transport and timing.",
+   "priority": 3,
+   "status": "proposed"
+  },
+  {
+   "id": "nm-039",
+   "date": "2026-12-31",
+   "title": "Lake Dojran: Beaches, Fishing Traditions and How to Get There",
+   "path": "/destinations/lake-dojran",
+   "section": "/destinations",
+   "search_phrase": "lake dojran",
+   "why": "The country's third big lake, on the Greek border, is a summer favorite with no page on the site.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "nm-040",
+   "date": "2026-12-31",
+   "title": "Ohrid to Bitola by Bus",
+   "path": "/plan/ohrid-to-bitola",
+   "section": "/plan",
+   "search_phrase": "ohrid to bitola bus",
+   "why": "The standard Ohrid–Bitola–Pelister link on most loops; the site has no transport page for it.",
+   "priority": 2,
+   "status": "proposed"
+  },
+  {
+   "id": "nm-041",
+   "date": "2026-12-31",
+   "title": "Strumica and the Smolare and Kolešino Waterfalls",
+   "path": "/destinations/strumica-waterfalls",
+   "section": "/destinations",
+   "search_phrase": "smolare waterfall",
+   "why": "The southeast's waterfalls are among the most searched natural sights in the country and the region isn't covered.",
    "priority": 3,
    "status": "proposed"
   }
